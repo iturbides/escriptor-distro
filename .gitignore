@@ -1,0 +1,6 @@
+# Los instaladores van en Releases, nunca en el repositorio.
+*.AppImage
+*.rpm
+*.deb
+*.dmg
+*.zip
