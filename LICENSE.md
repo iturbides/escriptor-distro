@@ -1,62 +1,62 @@
-# Licencia de uso de Escriptor
+# Escriptor License Agreement
 
-Versión del texto: 1 · 1 de enero de 2027
+Text version: 1 · 1 January 2027
 
-## 1. Quién concede la licencia
+## 1. Who grants the license
 
-Escriptor es un programa de ordenador cuyo titular es Matias Iturbides («el Titular»). Sus datos completos figuran en el aviso legal de la web de Escriptor. Al instalar o usar Escriptor, o al activar una licencia, aceptas estas condiciones. Si aceptas en nombre de una empresa u otra entidad, declaras que tienes autoridad para obligarla. Si no estás de acuerdo, no lo uses.
+Escriptor is a computer program owned by Matias Iturbides ("the Owner"). His full details are given in the legal notice on the Escriptor website. By installing or using Escriptor, or by activating a license, you accept these terms. If you accept on behalf of a company or other entity, you declare that you have authority to bind it. If you do not agree, do not use it.
 
-## 2. Qué se te concede
+## 2. What you are granted
 
-Una licencia personal, no exclusiva e intransferible para instalar y usar Escriptor en todos los ordenadores de tu propiedad. Se paga una sola vez. El programa se licencia, no se vende: la propiedad y los derechos de autor siguen siendo del Titular.
+A personal, non-exclusive, non-transferable license to install and use Escriptor on all the computers you own. It is paid once. The program is licensed, not sold: ownership and copyright remain with the Owner.
 
-## 3. Prueba gratuita
+## 3. Free trial
 
-Escriptor funciona completo durante 14 días desde el primer arranque. Pasado ese plazo, sin licencia puedes abrir, leer y buscar en tus documentos, pero no escribir ni guardar cambios. La prueba no puede reutilizarse en un equipo donde ya terminó, ni reiniciarse o alargarse por ningún medio.
+Escriptor works in full for 14 days from the first launch. After that, without a license you can open, read and search your documents, but you cannot write or save changes. The trial cannot be reused on a computer where it has already ended, nor restarted or extended by any means.
 
-## 4. Actualizaciones
+## 4. Updates
 
-Tu licencia incluye las versiones publicadas durante 12 meses desde la compra. La fecha exacta aparece en Ayuda › Acerca de Escriptor («Actualizaciones incluidas hasta…»). Las versiones cubiertas puedes usarlas **sin límite de tiempo**. Las versiones publicadas después requieren una nueva licencia o renovación. La licencia se comprueba en tu equipo, sin conexión a internet.
+Your license includes the versions released during 12 months from the purchase. The exact date appears in Help › About Escriptor ("Updates included until…"). You may use the covered versions **for as long as you like**. Versions released later require a new license or a renewal. The license is checked on your computer, without an internet connection.
 
-## 5. Soporte
+## 5. Support
 
-Puedes escribir al contacto indicado al final. El soporte se ofrece con el mejor esfuerzo, tal cual, sin garantía de plazos de respuesta.
+You can write to the contact given at the end. Support is provided on a best-effort, as-is basis, with no guaranteed response times.
 
-## 6. Qué no puedes hacer
+## 6. What you may not do
 
-- Copiar o repartir el programa, o tu clave de licencia, a otras personas.
-- Vender, alquilar, prestar o sublicenciar Escriptor o tu licencia.
-- Descompilar o aplicar ingeniería inversa, salvo en lo que la ley permita expresamente aunque este contrato lo prohíba.
-- Quitar los avisos de derechos de autor, eludir la comprobación de la licencia o reutilizar la prueba gratuita.
+- Copy or share the program, or your license key, with other people.
+- Sell, rent, lend or sublicense Escriptor or your license.
+- Decompile or reverse engineer, except to the extent the law expressly allows despite this agreement forbidding it.
+- Remove copyright notices, bypass the license check or reuse the free trial.
 
-## 7. Tus documentos y tus datos
+## 7. Your documents and your data
 
-Tus textos son tuyos. Escriptor los guarda como archivos normales en tu equipo, no los envía a ningún sitio y no recopila datos personales ni estadísticas de uso. Escriptor guarda y recupera tu trabajo automáticamente, pero eso no sustituye a una copia de seguridad propia.
+Your texts are yours. Escriptor saves them as ordinary files on your computer, does not send them anywhere, and does not collect personal data or usage statistics. Escriptor saves and recovers your work automatically, but this does not replace a backup of your own.
 
-## 8. Componentes de terceros
+## 8. Third-party components
 
-Escriptor incluye software libre y diccionarios con sus propias licencias. Estas condiciones no limitan los derechos que esas licencias te dan sobre esos componentes.
+Escriptor includes free software and dictionaries under their own licenses. These terms do not limit the rights those licenses give you over those components.
 
-## 9. Garantía y responsabilidad
+## 9. Warranty and liability
 
-Escriptor se ofrece tal cual, sin garantías adicionales a las que la ley no permite excluir. Si eres consumidor, conservas los derechos legales que no se pueden renunciar. En lo que la ley permita, la responsabilidad del Titular se limita al precio que pagaste, y no alcanza al lucro cesante ni a daños indirectos. Eres el único responsable del uso que hagas de Escriptor y del contenido que escribas, guardes o publiques con él, así como de que ese uso cumpla la ley. El Titular no responde de ese uso ni de las consecuencias que tenga para ti o para terceros, ni del contenido de tus documentos. Nada de esto excluye la responsabilidad por dolo ni la que la ley no permita limitar.
+Escriptor is provided as is, without warranties beyond those the law does not allow to be excluded. If you are a consumer, you keep the legal rights that cannot be waived. As far as the law allows, the Owner's liability is limited to the price you paid, and does not extend to lost profits or indirect damages. You are solely responsible for how you use Escriptor and for the content you write, save or publish with it, and for ensuring that this use complies with the law. The Owner is not liable for that use or for its consequences to you or to third parties, nor for the content of your documents. Nothing here excludes liability for willful misconduct or any liability the law does not allow to be limited.
 
-## 10. Derecho de desistimiento
+## 10. Right of withdrawal
 
-Antes de pagar puedes probar Escriptor, con todas sus funciones, durante 14 días. Por eso, al comprar la licencia, entiendes que ya has dispuesto de una copia del programa para probarlo y que, una vez suministrada la clave de licencia, pierdes el derecho de desistimiento. Al finalizar la compra se te pedirá que aceptes expresamente el suministro inmediato del contenido digital y que reconozcas que con ello pierdes ese derecho.
+Before paying you can try Escriptor, with all its features, for 14 days. For that reason, when you buy the license you understand that you have already had a copy of the program to try, and that once the license key is supplied you lose the right of withdrawal. At the end of the purchase you will be asked to expressly accept the immediate supply of the digital content and to acknowledge that you thereby lose that right.
 
-## 11. Duración y terminación
+## 11. Duration and termination
 
-La licencia dura mientras cumplas estas condiciones. Si las incumples, el Titular puede revocarla. Como la licencia se comprueba en tu equipo, sin conexión, no puede desactivarse a distancia; aun así, seguir usando Escriptor después de que la licencia se haya revocado es un incumplimiento de estas condiciones y el Titular podrá exigirte que dejes de usarlo.
+The license lasts as long as you comply with these terms. If you breach them, the Owner may revoke it. Because the license is checked on your computer, without a connection, it cannot be deactivated remotely; even so, continuing to use Escriptor after the license has been revoked is a breach of these terms and the Owner may require you to stop using it.
 
-## 12. Cambios en estas condiciones
+## 12. Changes to these terms
 
-Las versiones nuevas pueden traer una versión nueva de este texto. Aplica el de la versión que tengas instalada.
+New versions may bring a new version of this text. The one that applies is the one in the version you have installed.
 
-## 13. Ley aplicable
+## 13. Governing law
 
-Estas condiciones se rigen por la ley española. Si eres consumidor, podrás acudir a los juzgados de tu domicilio. En el resto de casos, las partes se someten a los juzgados y tribunales de Barcelona, España.
+These terms are governed by Spanish law. If you are a consumer, you may go to the courts of your place of residence. In all other cases, the parties submit to the courts of Barcelona, Spain.
 
-## 14. Contacto
+## 14. Contact
 
 author@escriptor.com
