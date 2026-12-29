@@ -5,6 +5,7 @@ Version du manuel : 1 · décembre 2026 · Langue : français
 Escriptor est un éditeur de texte Markdown minimaliste pour écrire sans distraction. Il fonctionne sous Linux et macOS. Ce manuel décrit tout ce que fait l'application.
 
 Sur Mac, le symbole **⌘** désigne la touche Command.
+
 ---
 
 ## Sommaire
@@ -56,8 +57,8 @@ S'il ne s'ouvre pas, consultez la section [Résolution de problèmes](#19-résol
 
 ### Installer et ouvrir (macOS)
 
-1. Téléchargez le zip correspondant à votre Mac : `…-mac-arm64.zip` (puce Apple, M1 ou ultérieure) ou `…-mac-x64.zip` (Intel).
-2. Décompressez-le et déplacez **Escriptor.app** dans Applications.
+1. Téléchargez le fichier correspondant à votre Mac : `…-mac-arm64.dmg` (puce Apple, M1 ou ultérieure) ou `…-mac-x64.dmg` (Intel).
+2. Double-cliquez sur le `.dmg` et faites glisser **Escriptor** sur le dossier **Applications**. Éjectez ensuite le disque « Escriptor » et ouvrez l’application depuis Applications.
 3. La première fois, macOS la bloque car elle n’est pas certifiée par Apple : ouvrez-la, fermez l’avertissement et, dans **Réglages Système › Confidentialité et sécurité**, cliquez sur **Ouvrir quand même**.
 
 ### Le manuel dans l'application

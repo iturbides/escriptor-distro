@@ -5,6 +5,7 @@ Manual version: 1 · December 2026 · Language: English
 Escriptor is a minimalist Markdown text editor for writing without distractions. It runs on Linux and macOS. This manual describes everything the application does.
 
 On a Mac, the **⌘** symbol is the Command key.
+
 ---
 
 ## Contents
@@ -56,8 +57,8 @@ If it does not open, see the [Troubleshooting](#19-troubleshooting) section.
 
 ### Install and open (macOS)
 
-1. Download the zip for your Mac: `…-mac-arm64.zip` (Apple chip, M1 or later) or `…-mac-x64.zip` (Intel).
-2. Unzip it and move **Escriptor.app** to Applications.
+1. Download the file for your Mac: `…-mac-arm64.dmg` (Apple chip, M1 or later) or `…-mac-x64.dmg` (Intel).
+2. Double-click the `.dmg` and drag **Escriptor** onto the **Applications** folder. Then eject the "Escriptor" disk and open the application from Applications.
 3. The first time, macOS blocks it because it is not notarized by Apple: open it, close the warning and in **System Settings › Privacy & Security** press **Open Anyway**.
 
 ### The manual inside the application

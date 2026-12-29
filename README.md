@@ -35,10 +35,10 @@ To verify your download, put `SHA512SUMS` in the same folder and run:
 
 Choose the file for your Mac (Apple menu  > About This Mac):
 
-- **Apple chip** (M1 or later): `Escriptor-*-mac-arm64.zip`
-- **Intel processor**: `Escriptor-*-mac-x64.zip`
+- **Apple chip** (M1 or later): `Escriptor-*-mac-arm64.dmg`
+- **Intel processor**: `Escriptor-*-mac-x64.dmg`
 
-Unzip it and move **Escriptor.app** to your Applications folder.
+Open the `.dmg` file and drag **Escriptor** onto the **Applications** folder.
 
 This beta is not notarized by Apple, so macOS blocks it the first time:
 
@@ -71,7 +71,7 @@ Escriptor es un editor de texto en Markdown, minimalista, para escribir sin dist
 
 **Descarga para Linux (64 bits):** los instaladores se publicarán en [Releases](../../releases). Usa la AppImage en cualquier distribución, el `.rpm` en Fedora o el `.deb` en Debian y Ubuntu, con las órdenes de arriba.
 
-**Descarga para macOS:** `Escriptor-*-mac-arm64.zip` para chip Apple (M1 o posterior) o `Escriptor-*-mac-x64.zip` para procesador Intel. Descomprímelo y mueve **Escriptor.app** a Aplicaciones.
+**Descarga para macOS:** `Escriptor-*-mac-arm64.dmg` para chip Apple (M1 o posterior) o `Escriptor-*-mac-x64.dmg` para procesador Intel. Abre el `.dmg` y arrastra **Escriptor** a la carpeta Aplicaciones.
 
 La beta no está certificada por Apple, así que macOS la bloquea la primera vez:
 
@@ -95,7 +95,7 @@ Escriptor és un editor de text en Markdown, minimalista, per escriure sense dis
 
 **Descàrrega per a Linux (64 bits):** els instal·ladors es publicaran a [Releases](../../releases). Fes servir l'AppImage a qualsevol distribució, el `.rpm` a Fedora o el `.deb` a Debian i Ubuntu, amb les ordres de més amunt.
 
-**Descàrrega per a macOS:** `Escriptor-*-mac-arm64.zip` per a xip Apple (M1 o posterior) o `Escriptor-*-mac-x64.zip` per a processador Intel. Descomprimeix-lo i mou **Escriptor.app** a Aplicacions.
+**Descàrrega per a macOS:** `Escriptor-*-mac-arm64.dmg` per a xip Apple (M1 o posterior) o `Escriptor-*-mac-x64.dmg` per a processador Intel. Obre el `.dmg` i arrossega **Escriptor** a la carpeta Aplicacions.
 
 La beta no està certificada per Apple, de manera que macOS la bloqueja la primera vegada:
 

@@ -5,6 +5,7 @@ Versió del manual: 1 · desembre de 2026 · Idioma: català
 Escriptor és un editor de text en Markdown minimalista per escriure sense distraccions. Funciona a Linux i macOS. Aquest manual descriu tot el que fa l'aplicació.
 
 En un Mac, el símbol **⌘** és la tecla Command.
+
 ---
 
 ## Índex
@@ -56,8 +57,8 @@ Si no s'obre, mira la secció [Resolució de problemes](#19-resolució-de-proble
 
 ### Instal·lar i obrir (macOS)
 
-1. Baixa el zip del teu Mac: `…-mac-arm64.zip` (xip Apple, M1 o posterior) o `…-mac-x64.zip` (Intel).
-2. Descomprimeix-lo i mou **Escriptor.app** a Aplicacions.
+1. Baixa el fitxer del teu Mac: `…-mac-arm64.dmg` (xip Apple, M1 o posterior) o `…-mac-x64.dmg` (Intel).
+2. Fes doble clic al `.dmg` i arrossega **Escriptor** a la carpeta **Applications** (Aplicacions). Després expulsa el disc «Escriptor» i obre l’aplicació des d’Aplicacions.
 3. La primera vegada macOS la bloqueja perquè no està certificada per Apple: obre-la, tanca l’avís i a **Configuració del Sistema › Privacitat i seguretat** prem **Obre igualment**.
 
 ### El manual dins de l'aplicació
