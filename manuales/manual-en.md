@@ -53,6 +53,12 @@ What sets it apart:
 
 If it does not open, see the [Troubleshooting](#19-troubleshooting) section.
 
+### Install and open (macOS)
+
+1. Download the zip for your Mac: `…-mac-arm64.zip` (Apple chip, M1 or later) or `…-mac-x64.zip` (Intel).
+2. Unzip it and move **Escriptor.app** to Applications.
+3. The first time, macOS blocks it because it is not notarized by Apple: open it, close the warning and in **System Settings › Privacy & Security** press **Open Anyway**.
+
 ### The manual inside the application
 
 The first time you open Escriptor, this manual opens in a tab, in the interface language. It is an **unsaved copy**: you can type in it to experiment and it is not saved anywhere. It appears under "No collection", like any document opened without a collection; when you close the tab it disappears and does not open by itself again.
@@ -69,9 +75,9 @@ The license includes **12 months of updates** from the purchase date. Any versio
 
 ### Your first document
 
-1. When you open the application with no documents you will see "No document open". Press **New** (Ctrl+N).
+1. When you open the application with no documents you will see "No document open". Press **New** (Ctrl/Cmd+N).
 2. Type. The document is called "Untitled" and shows the "Unsaved" mark.
-3. Save it with **Ctrl+S**: the dialog opens so you can choose a folder and a name (it suggests "Untitled.md").
+3. Save it with **Ctrl/Cmd+S**: the dialog opens so you can choose a folder and a name (it suggests "Untitled.md").
 4. From then on the document saves itself as you type.
 
 ## 3. The window
@@ -98,12 +104,12 @@ From top to bottom:
 
 | Action | How |
 |---|---|
-| New document | File › New, or **Ctrl+N** |
-| Open files | File › Open…, or **Ctrl+O**. You can choose several at once |
-| Save | **Ctrl+S** |
-| Save as… | **Ctrl+Shift+S** |
-| Close the tab | **Ctrl+W**, the "×" on the tab, or a middle-click |
-| Next / previous tab | **Ctrl+Page Down** / **Ctrl+Page Up** |
+| New document | File › New, or **Ctrl/Cmd+N** |
+| Open files | File › Open…, or **Ctrl/Cmd+O**. You can choose several at once |
+| Save | **Ctrl/Cmd+S** |
+| Save as… | **Ctrl/Cmd+Shift+S** |
+| Close the tab | **Ctrl/Cmd+W**, the "×" on the tab, or a middle-click |
+| Next / previous tab | **Ctrl+Page Down (Mac: Ctrl+Fn+↓)** / **Ctrl+Page Up (Mac: Ctrl+Fn+↑)** |
 
 You can open files with the extensions `.md`, `.markdown`, `.mdown` and `.txt`.
 
@@ -128,7 +134,7 @@ Escriptor opens **a single window**: if you open a file from your file manager (
 ### Autosave
 
 - A document that is already saved to a file is **autosaved 2 seconds after you stop typing** (and at most every 10 seconds if you type without pausing). It is also saved when you switch tabs and when you leave the window.
-- A new document with no file **is not autosaved**: until you save it with Ctrl+S it is kept only as a draft.
+- A new document with no file **is not autosaved**: until you save it with Ctrl/Cmd+S it is kept only as a draft.
 - Writes are **atomic**: a temporary file is written and swapped in at the end, so a power cut does not leave a half-written file.
 
 ### Drafts and recovery
@@ -158,7 +164,7 @@ If you delete, move or rename an open file from **outside Escriptor** (or unplug
 
 Autosave stops: Escriptor **does not create the file again on its own**. Your text is still in the tab and in a draft. You decide:
 
-- **Create it again** (or Ctrl+S): saves it back where it was. Useful if it was deleted by mistake.
+- **Create it again** (or Ctrl/Cmd+S): saves it back where it was. Useful if it was deleted by mistake.
 - **Save as…**: saves it wherever you choose.
 - **If you moved it and have not typed anything since**: close the tab, choose "Don't save" and open the file from its new folder.
 - **If you moved it and have typed something since**: use "Save as…", choose the file in its new folder and agree to replace it.
@@ -167,7 +173,7 @@ If the file comes back, the notice goes away by itself. Escriptor does not know 
 
 ### Read-only files
 
-Escriptor **never modifies a read-only file**. You can open and read it like any other; if you type in it, a notice appears and your changes are kept in a draft. With **Save as…** (or Ctrl+S) you save them to another file. If you give it write permission, it is saved as usual when you come back to Escriptor.
+Escriptor **never modifies a read-only file**. You can open and read it like any other; if you type in it, a notice appears and your changes are kept in a draft. With **Save as…** (or Ctrl/Cmd+S) you save them to another file. If you give it write permission, it is saved as usual when you come back to Escriptor.
 
 ### If it cannot be saved
 
@@ -202,17 +208,17 @@ Escriptor highlights the syntax as you write, without hiding it. The symbols (`#
 
 Escriptor **inserts** the markup into the text (it never hides it), in two ways:
 
-- **Shortcuts**: **Ctrl+B** bold, **Ctrl+I** italic, **Ctrl+K** link. With no text selected they put in the pair of marks with the cursor between them. With the link, the destination is left selected so you can type it.
+- **Shortcuts**: **Ctrl/Cmd+B** bold, **Ctrl/Cmd+I** italic, **Ctrl/Cmd+K** link. With no text selected they put in the pair of marks with the cursor between them. With the link, the destination is left selected so you can type it.
 - **Formatting bar**: appears over the selected text.
   - With the **keyboard**: select with **Shift+arrows**; the bar appears after a short pause.
-  - With the **mouse**: select while holding down **Ctrl** (Cmd on macOS). A normal mouse selection does not show it; that way it does not get in the way when copying or deleting. (Shift+click works to extend the selection.)
+  - With the **mouse**: select while holding down **Ctrl/Cmd**. A normal mouse selection does not show it; that way it does not get in the way when copying or deleting. (Shift+click works to extend the selection.)
   - Buttons: **H1 H2 H3**, **bold**, *italic*, link, quote, list and numbered list. The "…" button adds headings 4 to 6, strikethrough, code and task list.
   - Each button **toggles**: if the format is already applied, it removes it. With a selection of several lines, lists, quotes and headings are applied to all of them (blank lines are skipped).
   - The bar stays while you chain formats; it goes away when you type, click outside, press **Escape** or scroll the text. It does not appear in Review mode. In the dark theme it is dark.
 
 - The **Tab** key indents; **Shift+Tab** removes the indent.
 - Long lines wrap visually to the window width; no line breaks are inserted.
-- **Undo**: Ctrl+Z · **Redo**: Ctrl+Y or Ctrl+Shift+Z. Each document has its own history, which is kept when you switch tabs.
+- **Undo**: Ctrl/Cmd+Z · **Redo**: Ctrl+Y or Ctrl+Shift+Z (Mac: Cmd+Shift+Z). Each document has its own history, which is kept when you switch tabs.
 
 ## 7. The sidebar
 
@@ -225,7 +231,7 @@ It has four areas:
 
 Each area folds and unfolds when you press its title.
 
-- **Show or hide the sidebar**: **Ctrl+\\** or **Ctrl+Shift+B** (or the sidebar icon at the bottom left of the status bar). Ctrl+Shift+B works the same on any keyboard layout.
+- **Show or hide the sidebar**: **Ctrl/Cmd+\\** or **Ctrl/Cmd+Shift+B** (or the sidebar icon at the bottom left of the status bar). Ctrl/Cmd+Shift+B works the same on any keyboard layout.
 - **Tab handle**: when the sidebar is hidden, a small handle with dots stays on the left edge, vertically centred. One click opens the sidebar and the handle disappears.
 - **Narrow windows**: if the window gets so small that less than about 560 px would be left for the text (with the default width, about 820 px of window), the sidebar **hides by itself** to leave room for writing and **comes back by itself** when you widen the window. If you closed it by hand, it stays closed: open it with the handle, the status bar icon or the shortcut.
 - In a narrow window the sidebar opens **over the text**, with a shadow, without moving it. It closes when you open another document, click on the text or press **Escape** (it does not close while you use the search box, a rename field or a menu). If you widen the window while it is open, it stays as a normal sidebar.
@@ -349,7 +355,7 @@ Rules for the total:
 
 ## 11. Searching your documents
 
-Press **Ctrl+Shift+F** (or Edit › Search documents) to take the cursor to the search box in the sidebar. If the sidebar was hidden, it is shown.
+Press **Ctrl/Cmd+Shift+F** (or Edit › Search documents) to take the cursor to the search box in the sidebar. If the sidebar was hidden, it is shown.
 
 - While there is text in the box, the **results replace** the sidebar's areas; when you clear it or press **Escape** they come back.
 - Two groups: **By name** and **In the text**, each with its number of results. Each result shows the file name, the collection it belongs to and, if the text matches, a fragment with the match highlighted.
@@ -363,12 +369,12 @@ Press **Ctrl+Shift+F** (or Edit › Search documents) to take the cursor to the 
 
 ### Find and replace in the document
 
-Press **Ctrl+F** (Edit › Find in Document…) to show a floating panel at the top right of the text; press **Ctrl+H** (on macOS, **Option+Cmd+F**; Edit › Replace in Document…) to show it with the replace field. If you had text selected, it is already typed in the field.
+Press **Ctrl/Cmd+F** (Edit › Find in Document…) to show a floating panel at the top right of the text; press **Ctrl+H (Mac: Option+Cmd+F)** (Edit › Replace in Document…) to show it with the replace field. If you had text selected, it is already typed in the field.
 
 - All matches are highlighted and the counter shows “2 of 3”. **Enter** goes to the next one and **Shift+Enter** to the previous one; **Esc** closes the panel and leaves the cursor in the text.
 - Three switches: **Aa** matches case (off by default), **ab** whole word and **.\*** regular expression. Accents always count: “solo” does not find “sólo”.
-- **Replace** changes the selected match and moves to the next; **All** changes them all at once, and a single **Ctrl+Z** undoes it. When done, the panel says how many were replaced ("3 matches replaced"). With a regular expression you can use `$1`, `$2`… in the replacement text.
-- It only acts on the open document. To search all your documents use the sidebar search (**Ctrl+Shift+F**); there is no bulk replace across files.
+- **Replace** changes the selected match and moves to the next; **All** changes them all at once, and a single **Ctrl/Cmd+Z** undoes it. When done, the panel says how many were replaced ("3 matches replaced"). With a regular expression you can use `$1`, `$2`… in the replacement text.
+- It only acts on the open document. To search all your documents use the sidebar search (**Ctrl/Cmd+Shift+F**); there is no bulk replace across files.
 
 ## 12. Renaming files
 
@@ -402,7 +408,7 @@ When renaming:
 
 Designed for **proofreading** a text, not for writing it. It dims everything except **the sentence** where the cursor is, and the cursor turns **red** to remind you that you are reviewing. The text does not change.
 
-**Turning it on**: the **eye** icon in the status bar, **Ctrl+Shift+E** or View › Review mode. It is not remembered when you reopen the application.
+**Turning it on**: the **eye** icon in the status bar, **Ctrl/Cmd+Shift+E** or View › Review mode. It is not remembered when you reopen the application.
 
 - All the text is dimmed except the sentence the cursor touches; if the cursor is not in any, everything is dimmed. **Selected** text is not dimmed.
 - The spell checker stays active.
@@ -420,9 +426,9 @@ Designed for **proofreading** a text, not for writing it. It dims everything exc
 
 For **reading** a document (the manual, a finished chapter, your notes) with the Markdown already rendered: headings, bold, lists, tables, quotes and links as they will look, without the `#`, `**`, etc.
 
-**Turning it on and off**: the **switch with the book** in the status bar (right after the eye), **Ctrl+Shift+L** or View › Reading mode. It is the same window: the text transforms with a soft fade and, when you press it again, you go back to the editor. **Escape** also exits.
+**Turning it on and off**: the **switch with the book** in the status bar (right after the eye), **Ctrl/Cmd+Shift+L** or View › Reading mode. It is the same window: the text transforms with a soft fade and, when you press it again, you go back to the editor. **Escape** also exits.
 
-- It works in full screen with the shortcut (if the status bar is not visible there is no switch, but **Ctrl+Shift+L** still works).
+- It works in full screen with the shortcut (if the status bar is not visible there is no switch, but **Ctrl/Cmd+Shift+L** still works).
 - **Each document keeps its state** while it is open. When you close the application or the document it is not remembered: they always start in edit mode.
 - When you go in, reading takes you to where your cursor was; when you go out, the editor returns to where you were reading (without moving the cursor).
 - The **eye** (Review mode) is dimmed and has no effect while you read; when you go back to editing, everything is as it was.
@@ -445,13 +451,13 @@ Like underlining on paper: select a sentence, right-click and choose **Highlight
 - To **remove** a highlight or change its colour, right-click the highlighted text: **Remove highlight** appears, and **Highlight ›** lets you pick another colour. You can also select a stretch of text and highlight it or remove its highlight.
 - Highlights are **visual only**: they are not written to your file, they do not count as a change, and they do not appear when printing, exporting or in reading mode. Any program opens your `.md` exactly as before.
 - They are stored inside Escriptor, **on this computer**, tied to the document. They are still there when you close and reopen (also in a new unsaved document, and if you save or rename it from Escriptor). With **Save as…**, the copy gets the same highlights and the original keeps its own. They **do not travel with the file**: if you copy the `.md` to another computer, they will not be there.
-- They move with the text as you write. If you type inside a highlight it grows; if you type right at its start or end it does not. If you delete all the highlighted text, the highlight goes with it. With Ctrl+Z (Cmd+Z) you can undo a highlight or get it back.
+- They move with the text as you write. If you type inside a highlight it grows; if you type right at its start or end it does not. If you delete all the highlighted text, the highlight goes with it. With Ctrl/Cmd+Z you can undo a highlight or get it back.
 - If you edit the file with **another program**, when you open it a highlight is only shown if its sentence is still exactly the same; if it changed, that highlight is discarded.
 - Removing a highlight deletes it completely: no history is kept. If you need it again, just add it again.
 
 ### Exporting and printing
 
-With **File › Export › As PDF…**, **As HTML…** or **As Word (.docx)…** (and **File › Print…**, Ctrl+P / Cmd+P) you can take your text out of Escriptor to send it, print it or publish it. It works the same from the editor or from reading mode, with saved or new documents, and it never changes your file.
+With **File › Export › As PDF…**, **As HTML…** or **As Word (.docx)…** (and **File › Print…**, Ctrl/Cmd+P) you can take your text out of Escriptor to send it, print it or publish it. It works the same from the editor or from reading mode, with saved or new documents, and it never changes your file.
 
 - The result is built from the text, not from what is on screen: it is always **light, on white**, with reading typography, comfortable margins and A4 size in the PDF. The HTML is a single file that opens in any browser.
 - The suggested name is the document's (`Report.pdf`) and the folder is the document's (or Documents, if it is not saved yet). You do not need to type the extension: it is added for you. If a file with that name already exists, you are asked before it is replaced.
@@ -464,17 +470,17 @@ With **File › Export › As PDF…**, **As HTML…** or **As Word (.docx)…**
 ## 16. Appearance: themes, zoom and full screen
 
 - **Theme**: light, dark or the **system** one (the default). It is chosen with the three icons at the foot of the sidebar, next to the gear (or View › Change theme, which also works while the sidebar is hidden). It is remembered.
-- **Zoom**: View › Zoom in / Zoom out / Actual size (Ctrl++, Ctrl+−, Ctrl+0). Zooming in works with the "+" key as your keyboard produces it: on a Spanish keyboard Ctrl++ is enough (no Shift); on an American one, Ctrl+= or Ctrl+Shift+=. The "+" on the numeric keypad works too.
-- **Full screen**: **F11** or View › Full screen (on macOS: Ctrl+Cmd+F).
+- **Zoom**: View › Zoom in / Zoom out / Actual size (Ctrl/Cmd++, Ctrl/Cmd+−, Ctrl/Cmd+0). Zooming in works with the "+" key as your keyboard produces it: on a Spanish keyboard Ctrl/Cmd++ is enough (no Shift); on an American one, Ctrl/Cmd+= or Ctrl/Cmd+Shift+=. The "+" on the numeric keypad works too.
+- **Full screen**: **F11** or View › Full screen (Mac: **Ctrl+Cmd+F** or View › Full screen).
 - **Interface language**: Spanish, English, Catalan or French. By default it follows the operating system's; it is changed in **View › Interface language** and applies the next time you open Escriptor (it does not reload immediately so as not to risk what you are writing).
 
 ### Settings
 
-Open the settings with the **gear** at the bottom of the sidebar (only visible while the sidebar is open), with **View › Settings…**, or with **Ctrl+,** (Cmd+, on macOS). Close them with **Esc** or the ✕. Changes apply instantly; there is no save button.
+Open the settings with the **gear** at the bottom of the sidebar (only visible while the sidebar is open), with **View › Settings…**, or with **Ctrl/Cmd+,**. Close them with **Esc** or the ✕. Changes apply instantly; there is no save button.
 
-- **Autosave**: on by default. If you turn it off, documents are saved only when you say so (Ctrl+S); closing a tab with changes makes Escriptor ask. Drafts still protect your text after an unexpected shutdown. Turning it back on saves any pending changes.
+- **Autosave**: on by default. If you turn it off, documents are saved only when you say so (Ctrl/Cmd+S); closing a tab with changes makes Escriptor ask. Drafts still protect your text after an unexpected shutdown. Turning it back on saves any pending changes.
 - **Restore tabs on startup**: on by default. When off, Escriptor starts with no tabs (recovery after an unexpected shutdown always works).
-- **Auto-hide sidebars**: off by default. When on, the sidebar and this settings panel hide by themselves so they never take up writing space. The sidebar floats **over** the text when you open it (without moving it). Everything open hides: when you **type** or **click** in the text (even if you opened it on purpose), or after 3, 5 or 10 seconds (your choice) with the pointer outside the bars. While the pointer is over a bar it stays open; it also does not hide while you use search, a name field or a menu. The sidebar opens by moving the pointer to the **left edge**, with the tab, the icon or Ctrl+Shift+B (the panel, with the gear or Ctrl+,). If you close the sidebar by hand, the edge will not reopen it until you open it again.
+- **Auto-hide sidebars**: off by default. When on, the sidebar and this settings panel hide by themselves so they never take up writing space. The sidebar floats **over** the text when you open it (without moving it). Everything open hides: when you **type** or **click** in the text (even if you opened it on purpose), or after 3, 5 or 10 seconds (your choice) with the pointer outside the bars. While the pointer is over a bar it stays open; it also does not hide while you use search, a name field or a menu. The sidebar opens by moving the pointer to the **left edge**, with the tab, the icon or Ctrl/Cmd+Shift+B (the panel, with the gear or Ctrl/Cmd+,). If you close the sidebar by hand, the edge will not reopen it until you open it again.
 - **Hide the tabs while typing**: on by default. When the sidebar is closed, the tabs fade away while you write ([more details](#the-tabs)). When off, they are always in view.
 - **Line spacing**: four options, the normal one and three with +0.25, +0.5 and +0.75 extra spacing.
 - **Typeface**: “Roboto Mono” (the default) or “Source Sans 3”. Both are built into the application, so everyone sees exactly the same on any computer. It changes only the editor and reading-mode letters; exports do not change.
@@ -485,13 +491,13 @@ Open the settings with the **gear** at the bottom of the sidebar (only visible w
 - **Text width** (editor column): **Narrow** (620 px), **Normal** (780 px, default), **Wide** (960 px) or **Full** (90% of the space beside the sidebar, centered). The sidebar hides itself on narrow windows according to the chosen width.
 - **Restore default settings**: puts every setting back to factory values.
 
-**Zoom and text size are not the same thing**: zoom (Ctrl++, Ctrl+−) scales the whole application, like moving closer to the screen; text size changes only the editor font.
+**Zoom and text size are not the same thing**: zoom (Ctrl/Cmd++, Ctrl/Cmd+−) scales the whole application, like moving closer to the screen; text size changes only the editor font.
 
 ### Lowering the curtain
 
 For when you step away for a moment (to get a coffee, to the counter of a café) and you do not want anyone to glance at your text. **Lowering the curtain** covers the whole window, sidebar, tabs and status bar included, and leaves only the Escriptor logo.
 
-- **Lower it**: View › Lower the curtain, **Ctrl+Shift+T** (Cmd+Shift+T on macOS) or the curtain icon in the status bar. The first time, it asks you to choose **four numbers**, which you type twice to avoid mistakes.
+- **Lower it**: View › Lower the curtain, **Ctrl/Cmd+Shift+T** or the curtain icon in the status bar. The first time, it asks you to choose **four numbers**, which you type twice to avoid mistakes.
 - **Raise it**: click the logo and type the four numbers. If you get them wrong, the circles shake and empty; after three failures in a row there is a pause of a few seconds. **Esc** goes back to the previous screen.
 - **Change the numbers**: Settings › Curtain › Change… (you do not need to remember the old ones, so it also works if you have forgotten them).
 - **Your text is safe**: lowering the curtain does not close anything or stop saving. Saved documents keep autosaving and drafts keep being protected. When you raise it, everything is as you left it, with the cursor in place. While it is down, the window title does not show the document name either.
@@ -500,32 +506,30 @@ For when you step away for a moment (to get a coffee, to the counter of a café)
 
 ## 17. Keyboard shortcuts
 
-On macOS, use **Cmd** where it says Ctrl.
-
 | Shortcut | Action |
 |---|---|
-| Ctrl+N | New document |
-| Ctrl+O | Open files |
-| Ctrl+S | Save |
-| Ctrl+Shift+S | Save as… |
+| Ctrl/Cmd+N | New document |
+| Ctrl/Cmd+O | Open files |
+| Ctrl/Cmd+S | Save |
+| Ctrl/Cmd+Shift+S | Save as… |
 | F2 | Rename the file |
-| Ctrl+W | Close the tab |
-| Ctrl+Page Down / Ctrl+Page Up | Next / previous tab |
-| Ctrl+Shift+F | Search documents |
-| Ctrl+F | Find in the document |
-| Ctrl+H (Option+Cmd+F on macOS) | Find and replace in the document |
-| Ctrl+\\ or Ctrl+Shift+B | Show or hide the sidebar |
-| Ctrl+, | Open the settings |
-| Ctrl+B / Ctrl+I / Ctrl+K | Bold / italic / link |
-| Ctrl+Shift+E | Review mode |
-| Ctrl+Shift+L | Reading mode |
-| Ctrl+Shift+T | Lower the curtain |
-| Ctrl+P | Print |
+| Ctrl/Cmd+W | Close the tab |
+| Ctrl+Page Down / Ctrl+Page Up (Mac: Ctrl+Fn+↓ / Ctrl+Fn+↑) | Next / previous tab |
+| Ctrl/Cmd+Shift+F | Search documents |
+| Ctrl/Cmd+F | Find in the document |
+| Ctrl+H (Mac: Option+Cmd+F) | Find and replace in the document |
+| Ctrl/Cmd+\\ or Ctrl/Cmd+Shift+B | Show or hide the sidebar |
+| Ctrl/Cmd+, | Open the settings |
+| Ctrl/Cmd+B / Ctrl/Cmd+I / Ctrl/Cmd+K | Bold / italic / link |
+| Ctrl/Cmd+Shift+E | Review mode |
+| Ctrl/Cmd+Shift+L | Reading mode |
+| Ctrl/Cmd+Shift+T | Lower the curtain |
+| Ctrl/Cmd+P | Print |
 | F1 | Open the user manual |
-| F11 | Full screen |
-| Ctrl++ / Ctrl+− / Ctrl+0 | Zoom in / zoom out / actual size |
-| Ctrl+Z | Undo |
-| Ctrl+Y or Ctrl+Shift+Z | Redo |
+| F11 (Mac: Ctrl+Cmd+F) | Full screen |
+| Ctrl/Cmd++ / Ctrl/Cmd+− / Ctrl/Cmd+0 | Zoom in / zoom out / actual size |
+| Ctrl/Cmd+Z | Undo |
+| Ctrl+Y or Ctrl+Shift+Z (Mac: Cmd+Shift+Z) | Redo |
 | Tab / Shift+Tab | Indent / remove indent |
 | Escape | Cancel a text box, clear the search, close a menu |
 
@@ -552,6 +556,8 @@ Your texts are **never** saved there: they are wherever you save them.
 ## 19. Troubleshooting
 
 **The AppImage does not open.** Check that it has permission to run. If the system asks for "FUSE": install `fuse-libs` (Fedora) or `libfuse2` (Debian/Ubuntu); or run it with `./Escriptor-….AppImage --appimage-extract-and-run`.
+
+**macOS says the application is damaged.** If you downloaded it from the official site, run `xattr -cr /Applications/Escriptor.app` in Terminal and open it again.
 
 **"It is not encoded in UTF-8, so it is not opened so as not to damage it."** The file uses another encoding (for example, Latin-1). Convert it to UTF-8 with another program and open it again.
 

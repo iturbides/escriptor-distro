@@ -53,6 +53,12 @@ Ce qui le distingue :
 
 S'il ne s'ouvre pas, consultez la section [Résolution de problèmes](#19-résolution-de-problèmes).
 
+### Installer et ouvrir (macOS)
+
+1. Téléchargez le zip correspondant à votre Mac : `…-mac-arm64.zip` (puce Apple, M1 ou ultérieure) ou `…-mac-x64.zip` (Intel).
+2. Décompressez-le et déplacez **Escriptor.app** dans Applications.
+3. La première fois, macOS la bloque car elle n’est pas certifiée par Apple : ouvrez-la, fermez l’avertissement et, dans **Réglages Système › Confidentialité et sécurité**, cliquez sur **Ouvrir quand même**.
+
 ### Le manuel dans l'application
 
 La première fois que vous ouvrez Escriptor, ce manuel s'ouvre dans un onglet, dans la langue de l'interface. C'est une **copie non enregistrée** : vous pouvez y écrire pour essayer, rien n'est enregistré. Il apparaît sous « Sans collection » comme tout document ouvert sans collection ; en fermant l'onglet, il disparaît et ne se rouvre pas tout seul.
@@ -69,9 +75,9 @@ La licence comprend **12 mois de mises à jour** à partir de l'achat. Toute ver
 
 ### Votre premier document
 
-1. En ouvrant l'application sans document, vous verrez « Aucun document ouvert ». Appuyez sur **Nouveau** (Ctrl+N).
+1. En ouvrant l'application sans document, vous verrez « Aucun document ouvert ». Appuyez sur **Nouveau** (Ctrl/Cmd+N).
 2. Écrivez. Le document s'appelle « Sans titre » et affiche la marque « Non enregistré ».
-3. Enregistrez-le avec **Ctrl+S** : la boîte de dialogue s'ouvre pour choisir le dossier et le nom (elle propose « Sans titre.md »).
+3. Enregistrez-le avec **Ctrl/Cmd+S** : la boîte de dialogue s'ouvre pour choisir le dossier et le nom (elle propose « Sans titre.md »).
 4. À partir de là, le document s'enregistre tout seul pendant que vous écrivez.
 
 ## 3. La fenêtre
@@ -98,12 +104,12 @@ De haut en bas :
 
 | Action | Comment |
 |---|---|
-| Nouveau document | Fichier › Nouveau, ou **Ctrl+N** |
-| Ouvrir des fichiers | Fichier › Ouvrir…, ou **Ctrl+O**. Vous pouvez en choisir plusieurs à la fois |
-| Enregistrer | **Ctrl+S** |
-| Enregistrer sous… | **Ctrl+Maj+S** |
-| Fermer l'onglet | **Ctrl+W**, la « × » de l'onglet ou un clic avec la molette de la souris |
-| Onglet suivant / précédent | **Ctrl+Page suiv.** / **Ctrl+Page préc.** |
+| Nouveau document | Fichier › Nouveau, ou **Ctrl/Cmd+N** |
+| Ouvrir des fichiers | Fichier › Ouvrir…, ou **Ctrl/Cmd+O**. Vous pouvez en choisir plusieurs à la fois |
+| Enregistrer | **Ctrl/Cmd+S** |
+| Enregistrer sous… | **Ctrl/Cmd+Maj+S** |
+| Fermer l'onglet | **Ctrl/Cmd+W**, la « × » de l'onglet ou un clic avec la molette de la souris |
+| Onglet suivant / précédent | **Ctrl+Page suiv. (Mac: Ctrl+Fn+↓)** / **Ctrl+Page préc. (Mac: Ctrl+Fn+↑)** |
 
 Vous pouvez ouvrir des fichiers avec les extensions `.md`, `.markdown`, `.mdown` et `.txt`.
 
@@ -128,7 +134,7 @@ Escriptor ouvre **une seule fenêtre** : si vous ouvrez un fichier depuis le ges
 ### Enregistrement automatique
 
 - Un document déjà enregistré dans un fichier est **enregistré automatiquement 2 secondes après que vous avez cessé d'écrire** (et au plus toutes les 10 secondes si vous écrivez sans arrêt). Il l'est aussi quand vous changez d'onglet et quand vous quittez la fenêtre.
-- Un document nouveau, sans fichier, **n'est pas enregistré automatiquement** : tant que vous ne l'enregistrez pas avec Ctrl+S, il n'est conservé que comme brouillon.
+- Un document nouveau, sans fichier, **n'est pas enregistré automatiquement** : tant que vous ne l'enregistrez pas avec Ctrl/Cmd+S, il n'est conservé que comme brouillon.
 - Les écritures sont **atomiques** : un fichier temporaire est écrit puis substitué à la fin, de sorte qu'une coupure de courant ne laisse pas un fichier à moitié écrit.
 
 ### Brouillons et récupération
@@ -158,7 +164,7 @@ Si vous supprimez, déplacez ou renommez un fichier ouvert **en dehors d'Escript
 
 L'enregistrement automatique s'arrête : Escriptor **ne recrée pas le fichier de lui-même**. Votre texte reste dans l'onglet et dans un brouillon. C'est vous qui décidez :
 
-- **Le recréer** (ou Ctrl+S) : l'enregistre à nouveau là où il était. Utile s'il a été supprimé par erreur.
+- **Le recréer** (ou Ctrl/Cmd+S) : l'enregistre à nouveau là où il était. Utile s'il a été supprimé par erreur.
 - **Enregistrer sous…** : l'enregistre où vous voulez.
 - **Si vous l'avez déplacé et n'avez rien écrit depuis** : fermez l'onglet, choisissez « Ne pas enregistrer » et ouvrez le fichier depuis son nouveau dossier.
 - **Si vous l'avez déplacé et avez écrit quelque chose depuis** : utilisez « Enregistrer sous… », choisissez le fichier dans son nouveau dossier et acceptez de le remplacer.
@@ -167,7 +173,7 @@ Si le fichier revient à sa place, l'avertissement disparaît tout seul. Escript
 
 ### Fichiers en lecture seule
 
-Escriptor **ne modifie jamais un fichier en lecture seule**. Vous pouvez l'ouvrir et le lire comme n'importe quel autre ; si vous y écrivez, un avertissement apparaît et vos modifications sont conservées dans un brouillon. Avec **Enregistrer sous…** (ou Ctrl+S), vous les enregistrez dans un autre fichier. Si vous lui donnez le droit d'écriture, il est enregistré normalement à votre retour dans Escriptor.
+Escriptor **ne modifie jamais un fichier en lecture seule**. Vous pouvez l'ouvrir et le lire comme n'importe quel autre ; si vous y écrivez, un avertissement apparaît et vos modifications sont conservées dans un brouillon. Avec **Enregistrer sous…** (ou Ctrl/Cmd+S), vous les enregistrez dans un autre fichier. Si vous lui donnez le droit d'écriture, il est enregistré normalement à votre retour dans Escriptor.
 
 ### S'il est impossible d'enregistrer
 
@@ -202,17 +208,17 @@ Escriptor met la syntaxe en évidence pendant que vous écrivez, sans la cacher.
 
 Escriptor **insère** le balisage dans le texte (il ne le cache jamais), de deux manières :
 
-- **Raccourcis** : **Ctrl+B** gras, **Ctrl+I** italique, **Ctrl+K** lien. Sans texte sélectionné, ils placent la paire de marques avec le curseur au milieu. Avec le lien, la destination reste sélectionnée pour que vous l'écriviez.
+- **Raccourcis** : **Ctrl/Cmd+B** gras, **Ctrl/Cmd+I** italique, **Ctrl/Cmd+K** lien. Sans texte sélectionné, ils placent la paire de marques avec le curseur au milieu. Avec le lien, la destination reste sélectionnée pour que vous l'écriviez.
 - **Barre de mise en forme** : elle apparaît au-dessus du texte sélectionné.
   - Au **clavier** : sélectionnez avec **Maj+flèches** ; la barre apparaît après une courte pause.
-  - À la **souris** : sélectionnez en maintenant **Ctrl** enfoncée (Cmd sur macOS). Une sélection normale à la souris ne l'affiche pas ; ainsi elle ne gêne pas quand vous copiez ou supprimez. (Maj+clic permet d'étendre la sélection.)
+  - À la **souris** : sélectionnez en maintenant **Ctrl/Cmd** enfoncée. Une sélection normale à la souris ne l'affiche pas ; ainsi elle ne gêne pas quand vous copiez ou supprimez. (Maj+clic permet d'étendre la sélection.)
   - Boutons : **H1 H2 H3**, **gras**, *italique*, lien, citation, liste et liste numérotée. Le bouton « … » ajoute les titres 4 à 6, le barré, le code et la liste de tâches.
   - Chaque bouton **bascule** : si la mise en forme est déjà appliquée, il la retire. Avec une sélection de plusieurs lignes, les listes, citations et titres s'appliquent à toutes (les lignes vides sont ignorées).
   - La barre reste pendant que vous enchaînez les mises en forme ; elle disparaît quand vous écrivez, cliquez ailleurs, appuyez sur **Échap** ou faites défiler le texte. Elle n'apparaît pas en Mode Révision. Dans le thème sombre, elle est sombre.
 
 - La touche **Tab** indente ; **Maj+Tab** supprime l'indentation.
 - Les lignes longues s'ajustent visuellement à la largeur de la fenêtre ; aucun saut de ligne n'est inséré.
-- **Annuler** : Ctrl+Z · **Rétablir** : Ctrl+Y ou Ctrl+Maj+Z. Chaque document a son propre historique, conservé quand vous changez d'onglet.
+- **Annuler** : Ctrl/Cmd+Z · **Rétablir** : Ctrl+Y ou Ctrl+Maj+Z (Mac: Cmd+Maj+Z). Chaque document a son propre historique, conservé quand vous changez d'onglet.
 
 ## 7. La barre latérale
 
@@ -225,7 +231,7 @@ Elle comporte quatre zones :
 
 Chaque zone se replie et se déplie en appuyant sur son titre.
 
-- **Afficher ou masquer la barre latérale** : **Ctrl+\\** ou **Ctrl+Maj+B** (ou l'icône de la barre latérale, en bas à gauche de la barre d'état). Ctrl+Maj+B fonctionne de la même façon avec n'importe quelle disposition de clavier.
+- **Afficher ou masquer la barre latérale** : **Ctrl/Cmd+\\** ou **Ctrl/Cmd+Maj+B** (ou l'icône de la barre latérale, en bas à gauche de la barre d'état). Ctrl/Cmd+Maj+B fonctionne de la même façon avec n'importe quelle disposition de clavier.
 - **Languette** : quand la barre latérale est masquée, une petite languette avec des points reste sur le bord gauche, centrée verticalement. Un clic ouvre la barre et la languette disparaît.
 - **Fenêtres étroites** : si la fenêtre devient si petite qu'il resterait moins d'environ 560 px pour le texte (avec la largeur par défaut, environ 820 px de fenêtre), la barre latérale **se masque toute seule** pour laisser de la place à l'écriture et **réapparaît toute seule** quand vous élargissez la fenêtre. Si vous l'avez fermée à la main, elle reste fermée : ouvrez-la avec la languette, l'icône de la barre d'état ou le raccourci.
 - Dans une fenêtre étroite, la barre s'ouvre **par-dessus le texte**, avec une ombre, sans le déplacer. Elle se ferme quand vous ouvrez un autre document, cliquez dans le texte ou appuyez sur **Échap** (elle ne se ferme pas pendant que vous utilisez la recherche, un champ de renommage ou un menu). Si vous élargissez la fenêtre alors qu'elle est ouverte, elle reste comme une barre normale.
@@ -349,7 +355,7 @@ Règles du total :
 
 ## 11. Rechercher dans vos documents
 
-Appuyez sur **Ctrl+Maj+F** (ou Édition › Rechercher dans les documents) pour amener le curseur dans le champ de recherche de la barre latérale. Si la barre était masquée, elle s'affiche.
+Appuyez sur **Ctrl/Cmd+Maj+F** (ou Édition › Rechercher dans les documents) pour amener le curseur dans le champ de recherche de la barre latérale. Si la barre était masquée, elle s'affiche.
 
 - Tant qu'il y a du texte dans le champ, les **résultats remplacent** les zones de la barre latérale ; quand vous l'effacez ou appuyez sur **Échap**, elles reviennent.
 - Deux groupes : **Par nom** et **Dans le contenu**, chacun avec son nombre de résultats. Chaque résultat affiche le nom du fichier, la collection à laquelle il appartient et, si le contenu correspond, un extrait avec la correspondance en évidence.
@@ -363,12 +369,12 @@ Appuyez sur **Ctrl+Maj+F** (ou Édition › Rechercher dans les documents) pour 
 
 ### Rechercher et remplacer dans le document
 
-Avec **Ctrl+F** (Édition › Rechercher dans le document…) un panneau flottant apparaît en haut à droite du texte ; avec **Ctrl+H** (sous macOS, **Option+Cmd+F** ; Édition › Remplacer dans le document…) il apparaît avec le champ de remplacement. Si du texte était sélectionné, il est déjà saisi dans le champ.
+Avec **Ctrl/Cmd+F** (Édition › Rechercher dans le document…) un panneau flottant apparaît en haut à droite du texte ; avec **Ctrl+H (Mac: Option+Cmd+F)** (Édition › Remplacer dans le document…) il apparaît avec le champ de remplacement. Si du texte était sélectionné, il est déjà saisi dans le champ.
 
 - Toutes les occurrences sont surlignées et le compteur affiche « 2 sur 3 ». **Entrée** va à la suivante et **Maj+Entrée** à la précédente ; **Échap** ferme le panneau et laisse le curseur dans le texte.
 - Trois interrupteurs : **Aa** respecte la casse (désactivé par défaut), **ab** mot entier et **.\*** expression régulière. Les accents comptent toujours : « solo » ne trouve pas « sólo ».
-- **Remplacer** change l'occurrence sélectionnée et passe à la suivante ; **Tout** les change toutes d'un coup, et un seul **Ctrl+Z** l'annule. Ensuite, le panneau indique combien ont été remplacées (« 3 occurrences remplacées »). Avec une expression régulière vous pouvez utiliser `$1`, `$2`… dans le texte de remplacement.
-- Il n'agit que sur le document ouvert. Pour chercher dans tous vos documents, utilisez la recherche de la barre latérale (**Ctrl+Maj+F**) ; il n'y a pas de remplacement en masse entre fichiers.
+- **Remplacer** change l'occurrence sélectionnée et passe à la suivante ; **Tout** les change toutes d'un coup, et un seul **Ctrl/Cmd+Z** l'annule. Ensuite, le panneau indique combien ont été remplacées (« 3 occurrences remplacées »). Avec une expression régulière vous pouvez utiliser `$1`, `$2`… dans le texte de remplacement.
+- Il n'agit que sur le document ouvert. Pour chercher dans tous vos documents, utilisez la recherche de la barre latérale (**Ctrl/Cmd+Maj+F**) ; il n'y a pas de remplacement en masse entre fichiers.
 
 ## 12. Renommer des fichiers
 
@@ -402,7 +408,7 @@ Lors du renommage :
 
 Conçu pour **corriger** un texte, pas pour l'écrire. Il atténue tout sauf **la phrase** où se trouve le curseur, et le curseur devient **rouge** pour vous rappeler que vous êtes en train de réviser. Le texte ne change pas.
 
-**L'activer** : l'icône de l'**œil** dans la barre d'état, **Ctrl+Maj+E** ou Affichage › Mode Révision. Il n'est pas mémorisé quand vous rouvrez l'application.
+**L'activer** : l'icône de l'**œil** dans la barre d'état, **Ctrl/Cmd+Maj+E** ou Affichage › Mode Révision. Il n'est pas mémorisé quand vous rouvrez l'application.
 
 - Tout le texte est atténué sauf la phrase que touche le curseur ; si le curseur n'est dans aucune, tout est atténué. Le texte **sélectionné** n'est pas atténué.
 - Le correcteur orthographique reste actif.
@@ -420,9 +426,9 @@ Conçu pour **corriger** un texte, pas pour l'écrire. Il atténue tout sauf **l
 
 Pour **lire** un document (le manuel, un chapitre terminé, vos notes) avec le Markdown déjà mis en forme : titres, gras, listes, tableaux, citations et liens tels qu'ils apparaîtront, sans les signes `#`, `**`, etc.
 
-**L'activer et le désactiver** : l'**interrupteur avec le livre** de la barre d'état (juste après l'œil), **Ctrl+Maj+L** ou Affichage › Mode lecture. C'est la même fenêtre : le texte se transforme avec un doux fondu et, en appuyant de nouveau, vous revenez à l'éditeur. **Échap** en sort aussi.
+**L'activer et le désactiver** : l'**interrupteur avec le livre** de la barre d'état (juste après l'œil), **Ctrl/Cmd+Maj+L** ou Affichage › Mode lecture. C'est la même fenêtre : le texte se transforme avec un doux fondu et, en appuyant de nouveau, vous revenez à l'éditeur. **Échap** en sort aussi.
 
-- Il fonctionne en plein écran avec le raccourci (si la barre d'état n'est pas visible, il n'y a pas d'interrupteur, mais **Ctrl+Maj+L** reste valable).
+- Il fonctionne en plein écran avec le raccourci (si la barre d'état n'est pas visible, il n'y a pas d'interrupteur, mais **Ctrl/Cmd+Maj+L** reste valable).
 - **Chaque document garde son état** tant qu'il est ouvert. En fermant l'application ou le document, il n'est pas mémorisé : ils démarrent toujours en mode édition.
 - En entrant, la lecture vous amène là où était votre curseur ; en sortant, l'éditeur revient là où vous en étiez de votre lecture (sans déplacer le curseur).
 - L'**œil** (Mode Révision) est atténué et sans effet pendant que vous lisez ; en revenant à l'édition, tout est comme avant.
@@ -445,13 +451,13 @@ Comme souligner sur papier : sélectionnez une phrase, faites un clic droit et c
 - Pour **retirer** un surlignage ou changer sa couleur, faites un clic droit sur le texte surligné : **Retirer le surlignage** apparaît, et **Surligner ›** permet de choisir une autre couleur. Vous pouvez aussi sélectionner un passage et le surligner ou lui retirer son surlignage.
 - Les surlignages sont **purement visuels** : ils ne sont pas écrits dans votre fichier, ne le comptent pas comme modifié et n'apparaissent ni à l'impression, ni à l'exportation, ni en mode lecture. N'importe quel programme ouvre votre `.md` exactement comme avant.
 - Ils sont enregistrés dans Escriptor, **sur cet ordinateur**, liés au document. Ils sont toujours là après fermeture et réouverture (aussi dans un nouveau document non enregistré, et si vous l'enregistrez ou le renommez depuis Escriptor). Avec **Enregistrer sous…**, la copie reçoit les mêmes surlignages et l'original garde les siens. Ils **ne voyagent pas avec le fichier** : si vous copiez le `.md` sur un autre ordinateur, ils n'y seront pas.
-- Ils suivent le texte pendant que vous écrivez. Si vous écrivez à l'intérieur d'un surlignage, il s'agrandit ; si vous écrivez juste à son début ou à sa fin, non. Si vous supprimez tout le texte surligné, le surlignage disparaît avec lui. Avec Ctrl+Z (Cmd+Z) vous pouvez annuler un surlignage ou le retrouver.
+- Ils suivent le texte pendant que vous écrivez. Si vous écrivez à l'intérieur d'un surlignage, il s'agrandit ; si vous écrivez juste à son début ou à sa fin, non. Si vous supprimez tout le texte surligné, le surlignage disparaît avec lui. Avec Ctrl/Cmd+Z vous pouvez annuler un surlignage ou le retrouver.
 - Si vous modifiez le fichier avec **un autre programme**, à l'ouverture un surlignage n'est affiché que si sa phrase est toujours exactement la même ; si elle a changé, ce surlignage est écarté.
 - Retirer un surlignage le supprime complètement : aucun historique n'est conservé. Si vous en avez de nouveau besoin, remettez-le.
 
 ### Exporter et imprimer
 
-Avec **Fichier › Exporter › En PDF…**, **En HTML…** ou **En Word (.docx)…** (et **Fichier › Imprimer…**, Ctrl+P / Cmd+P), vous pouvez sortir votre texte d'Escriptor pour l'envoyer, l'imprimer ou le publier. Cela fonctionne de la même façon depuis l'éditeur ou le mode lecture, avec des documents enregistrés ou nouveaux, et ne modifie jamais votre fichier.
+Avec **Fichier › Exporter › En PDF…**, **En HTML…** ou **En Word (.docx)…** (et **Fichier › Imprimer…**, Ctrl/Cmd+P), vous pouvez sortir votre texte d'Escriptor pour l'envoyer, l'imprimer ou le publier. Cela fonctionne de la même façon depuis l'éditeur ou le mode lecture, avec des documents enregistrés ou nouveaux, et ne modifie jamais votre fichier.
 
 - Le résultat est construit à partir du texte, pas de ce que vous voyez à l'écran : il est toujours **clair, sur fond blanc**, avec une typographie de lecture, des marges confortables et le format A4 pour le PDF. Le HTML est un fichier unique qui s'ouvre dans n'importe quel navigateur.
 - Le nom proposé est celui du document (`Rapport.pdf`) et le dossier est celui du document (ou Documents s'il n'est pas encore enregistré). Inutile de saisir l'extension : elle est ajoutée automatiquement. Si un fichier porte déjà ce nom, une confirmation vous est demandée avant de le remplacer.
@@ -464,17 +470,17 @@ Avec **Fichier › Exporter › En PDF…**, **En HTML…** ou **En Word (.docx)
 ## 16. Apparence : thèmes, zoom et plein écran
 
 - **Thème** : clair, sombre ou celui du **système** (par défaut). Il se choisit avec les trois icônes au bas de la barre latérale, à côté de la roue dentée (ou Affichage › Changer de thème, qui fonctionne aussi barre masquée). Il est mémorisé.
-- **Zoom** : Affichage › Zoom avant / Zoom arrière / Taille réelle (Ctrl++, Ctrl+−, Ctrl+0). Le zoom avant fonctionne avec la touche « + » telle que votre clavier la produit : sur un clavier espagnol, Ctrl++ suffit (sans Maj) ; sur un clavier américain, Ctrl+= ou Ctrl+Maj+=. Le « + » du pavé numérique fonctionne aussi.
-- **Plein écran** : **F11** ou Affichage › Plein écran (sur macOS : Ctrl+Cmd+F).
+- **Zoom** : Affichage › Zoom avant / Zoom arrière / Taille réelle (Ctrl/Cmd++, Ctrl/Cmd+−, Ctrl/Cmd+0). Le zoom avant fonctionne avec la touche « + » telle que votre clavier la produit : sur un clavier espagnol, Ctrl/Cmd++ suffit (sans Maj) ; sur un clavier américain, Ctrl/Cmd+= ou Ctrl/Cmd+Maj+=. Le « + » du pavé numérique fonctionne aussi.
+- **Plein écran** : **F11** ou Affichage › Plein écran (Mac: **Ctrl+Cmd+F** ou Affichage › Plein écran).
 - **Langue de l'interface** : espagnol, anglais, catalan ou français. Par défaut, elle suit celle du système d'exploitation ; elle se change dans **Affichage › Langue de l'interface** et s'applique la prochaine fois que vous ouvrez Escriptor (elle ne recharge pas immédiatement afin de ne pas risquer ce que vous êtes en train d'écrire).
 
 ### Réglages
 
-Ouvrez les réglages avec la **roue dentée** en bas de la barre latérale (visible seulement quand la barre est ouverte), avec **Affichage › Réglages…** ou avec **Ctrl+,** (Cmd+, sous macOS). Fermez-les avec **Échap** ou la ✕. Les changements s’appliquent immédiatement ; il n’y a pas de bouton d’enregistrement.
+Ouvrez les réglages avec la **roue dentée** en bas de la barre latérale (visible seulement quand la barre est ouverte), avec **Affichage › Réglages…** ou avec **Ctrl/Cmd+,**. Fermez-les avec **Échap** ou la ✕. Les changements s’appliquent immédiatement ; il n’y a pas de bouton d’enregistrement.
 
-- **Enregistrement automatique** : activé par défaut. Désactivé, les documents ne sont enregistrés que sur votre ordre (Ctrl+S) ; en fermant un onglet modifié, Escriptor vous demande quoi faire. Les brouillons continuent de protéger votre texte après une fermeture inattendue. En le réactivant, les modifications en attente sont enregistrées.
+- **Enregistrement automatique** : activé par défaut. Désactivé, les documents ne sont enregistrés que sur votre ordre (Ctrl/Cmd+S) ; en fermant un onglet modifié, Escriptor vous demande quoi faire. Les brouillons continuent de protéger votre texte après une fermeture inattendue. En le réactivant, les modifications en attente sont enregistrées.
 - **Restaurer les onglets à l’ouverture** : activé par défaut. Désactivé, Escriptor démarre sans onglets (la récupération après une fermeture inattendue fonctionne toujours).
-- **Masquage automatique des barres latérales** : désactivé par défaut. Activé, la barre latérale et ce panneau de réglages se masquent seuls pour ne jamais prendre de place quand vous écrivez. La barre latérale flotte **au-dessus** du texte quand vous l'ouvrez (sans le déplacer). Tout ce qui est ouvert se masque : quand vous **tapez** ou **cliquez** dans le texte (même si vous l'avez ouvert exprès), ou après 3, 5 ou 10 secondes (à votre choix) pointeur hors des barres. Tant que le pointeur est sur une barre, elle reste ouverte ; elle ne se masque pas non plus pendant que vous utilisez la recherche, un champ de nom ou un menu. La barre latérale s'ouvre en approchant le pointeur du **bord gauche**, avec la languette, l'icône ou Ctrl+Maj+B (le panneau, avec la roue dentée ou Ctrl+,). Si vous fermez la barre à la main, le bord ne la rouvre pas avant que vous l'ouvriez de nouveau.
+- **Masquage automatique des barres latérales** : désactivé par défaut. Activé, la barre latérale et ce panneau de réglages se masquent seuls pour ne jamais prendre de place quand vous écrivez. La barre latérale flotte **au-dessus** du texte quand vous l'ouvrez (sans le déplacer). Tout ce qui est ouvert se masque : quand vous **tapez** ou **cliquez** dans le texte (même si vous l'avez ouvert exprès), ou après 3, 5 ou 10 secondes (à votre choix) pointeur hors des barres. Tant que le pointeur est sur une barre, elle reste ouverte ; elle ne se masque pas non plus pendant que vous utilisez la recherche, un champ de nom ou un menu. La barre latérale s'ouvre en approchant le pointeur du **bord gauche**, avec la languette, l'icône ou Ctrl/Cmd+Maj+B (le panneau, avec la roue dentée ou Ctrl/Cmd+,). Si vous fermez la barre à la main, le bord ne la rouvre pas avant que vous l'ouvriez de nouveau.
 - **Masquer les onglets pendant la saisie** : activé par défaut. Quand la barre latérale est fermée, les onglets s’estompent pendant que vous écrivez ([plus de détails](#les-onglets)). Désactivé, ils sont toujours visibles.
 - **Interligne** : quatre options, la normale et trois avec +0,25, +0,5 et +0,75 d’espacement.
 - **Police** : « Roboto Mono » (par défaut) ou « Source Sans 3 ». Les deux sont incluses dans l’application, donc tout le monde voit exactement la même chose sur n’importe quel ordinateur. Elle ne change que la police de l’éditeur et du mode lecture ; les exports ne changent pas.
@@ -485,13 +491,13 @@ Ouvrez les réglages avec la **roue dentée** en bas de la barre latérale (visi
 - **Largeur du texte** (colonne de l’éditeur) : **Réduite** (620 px), **Normale** (780 px, par défaut), **Étendue** (960 px) ou **Complète** (90 % de l’espace à côté de la barre latérale, centrée). La barre latérale se masque seule dans les fenêtres étroites selon la largeur choisie.
 - **Rétablir les valeurs par défaut** : remet tous les réglages aux valeurs d’origine.
 
-**Zoom et taille du texte ne sont pas la même chose** : le zoom (Ctrl++, Ctrl+−) agrandit toute l’application, comme se rapprocher de l’écran ; la taille du texte ne change que la police de l’éditeur.
+**Zoom et taille du texte ne sont pas la même chose** : le zoom (Ctrl/Cmd++, Ctrl/Cmd+−) agrandit toute l’application, comme se rapprocher de l’écran ; la taille du texte ne change que la police de l’éditeur.
 
 ### Baisser le rideau
 
 Pour quand vous vous levez un instant (chercher un café, aller au comptoir d'un café) et que vous ne voulez pas que l'on jette un œil à votre texte. **Baisser le rideau** couvre toute la fenêtre, barre latérale, onglets et barre d'état compris, et ne laisse que le logo d'Escriptor.
 
-- **Le baisser** : Affichage › Baisser le rideau, **Ctrl+Maj+T** (Cmd+Maj+T sous macOS) ou l'icône du rideau dans la barre d'état. La première fois, il vous demande de choisir **quatre chiffres**, que vous saisissez deux fois pour éviter les erreurs.
+- **Le baisser** : Affichage › Baisser le rideau, **Ctrl/Cmd+Maj+T** ou l'icône du rideau dans la barre d'état. La première fois, il vous demande de choisir **quatre chiffres**, que vous saisissez deux fois pour éviter les erreurs.
 - **Le lever** : cliquez sur le logo et saisissez les quatre chiffres. Si vous vous trompez, les cercles tremblent et se vident ; après trois échecs de suite, il y a une pause de quelques secondes. **Échap** revient à l'écran précédent.
 - **Changer les chiffres** : Réglages › Rideau › Modifier… (inutile de se souvenir des anciens, cela fonctionne aussi si vous les avez oubliés).
 - **Votre texte est en sécurité** : baisser le rideau ne ferme rien et n'arrête pas l'enregistrement. Les documents enregistrés continuent de s'enregistrer automatiquement et les brouillons d'être protégés. Quand vous le levez, tout est comme vous l'aviez laissé, avec le curseur à sa place. Tant qu'il est baissé, le titre de la fenêtre n'affiche pas non plus le nom du document.
@@ -500,32 +506,30 @@ Pour quand vous vous levez un instant (chercher un café, aller au comptoir d'un
 
 ## 17. Raccourcis clavier
 
-Sur macOS, utilisez **Cmd** là où il est écrit Ctrl.
-
 | Raccourci | Action |
 |---|---|
-| Ctrl+N | Nouveau document |
-| Ctrl+O | Ouvrir des fichiers |
-| Ctrl+S | Enregistrer |
-| Ctrl+Maj+S | Enregistrer sous… |
+| Ctrl/Cmd+N | Nouveau document |
+| Ctrl/Cmd+O | Ouvrir des fichiers |
+| Ctrl/Cmd+S | Enregistrer |
+| Ctrl/Cmd+Maj+S | Enregistrer sous… |
 | F2 | Renommer le fichier |
-| Ctrl+W | Fermer l'onglet |
-| Ctrl+Page suiv. / Ctrl+Page préc. | Onglet suivant / précédent |
-| Ctrl+Maj+F | Rechercher dans les documents |
-| Ctrl+F | Rechercher dans le document |
-| Ctrl+H (Option+Cmd+F sous macOS) | Rechercher et remplacer dans le document |
-| Ctrl+\\ ou Ctrl+Maj+B | Afficher ou masquer la barre latérale |
-| Ctrl+, | Ouvrir les réglages |
-| Ctrl+B / Ctrl+I / Ctrl+K | Gras / italique / lien |
-| Ctrl+Maj+E | Mode Révision |
-| Ctrl+Maj+L | Mode lecture |
-| Ctrl+Maj+T | Baisser le rideau |
-| Ctrl+P | Imprimer |
+| Ctrl/Cmd+W | Fermer l'onglet |
+| Ctrl+Page suiv. / Ctrl+Page préc. (Mac: Ctrl+Fn+↓ / Ctrl+Fn+↑) | Onglet suivant / précédent |
+| Ctrl/Cmd+Maj+F | Rechercher dans les documents |
+| Ctrl/Cmd+F | Rechercher dans le document |
+| Ctrl+H (Mac: Option+Cmd+F) | Rechercher et remplacer dans le document |
+| Ctrl/Cmd+\\ ou Ctrl/Cmd+Maj+B | Afficher ou masquer la barre latérale |
+| Ctrl/Cmd+, | Ouvrir les réglages |
+| Ctrl/Cmd+B / Ctrl/Cmd+I / Ctrl/Cmd+K | Gras / italique / lien |
+| Ctrl/Cmd+Maj+E | Mode Révision |
+| Ctrl/Cmd+Maj+L | Mode lecture |
+| Ctrl/Cmd+Maj+T | Baisser le rideau |
+| Ctrl/Cmd+P | Imprimer |
 | F1 | Ouvrir le manuel d'utilisation |
-| F11 | Plein écran |
-| Ctrl++ / Ctrl+− / Ctrl+0 | Zoom avant / zoom arrière / taille réelle |
-| Ctrl+Z | Annuler |
-| Ctrl+Y ou Ctrl+Maj+Z | Rétablir |
+| F11 (Mac: Ctrl+Cmd+F) | Plein écran |
+| Ctrl/Cmd++ / Ctrl/Cmd+− / Ctrl/Cmd+0 | Zoom avant / zoom arrière / taille réelle |
+| Ctrl/Cmd+Z | Annuler |
+| Ctrl+Y ou Ctrl+Maj+Z (Mac: Cmd+Maj+Z) | Rétablir |
 | Tab / Maj+Tab | Indenter / supprimer l'indentation |
 | Échap | Annuler une zone de texte, effacer la recherche, fermer un menu |
 
@@ -552,6 +556,8 @@ Vos textes n'y sont **jamais** enregistrés : ils se trouvent là où vous les e
 ## 19. Résolution de problèmes
 
 **L'AppImage ne s'ouvre pas.** Vérifiez qu'elle a le droit d'exécution. Si le système demande « FUSE » : installez `fuse-libs` (Fedora) ou `libfuse2` (Debian/Ubuntu) ; ou lancez-la avec `./Escriptor-….AppImage --appimage-extract-and-run`.
+
+**macOS indique que l’application est endommagée.** Si vous l’avez téléchargée sur le site officiel, exécutez `xattr -cr /Applications/Escriptor.app` dans le Terminal puis rouvrez-la.
 
 **« Il n'est pas encodé en UTF-8, il n'est donc pas ouvert pour ne pas l'abîmer. »** Le fichier utilise un autre encodage (par exemple Latin-1). Convertissez-le en UTF-8 avec un autre programme et rouvrez-le.
 
