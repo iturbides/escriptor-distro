@@ -4,6 +4,7 @@ Versión del manual: 1 · diciembre de 2026 · Idioma: español
 
 Escriptor es un editor de texto en Markdown minimalista para escribir sin distracciones. Funciona en Linux y macOS. Este manual describe todo lo que hace la aplicación.
 
+En Mac, el símbolo **⌘** es la tecla Command.
 ---
 
 ## Índice
@@ -75,9 +76,9 @@ La licencia incluye **12 meses de actualizaciones** desde la compra. Cualquier v
 
 ### Tu primer documento
 
-1. Al abrir la aplicación sin documentos verás «Ningún documento abierto». Pulsa **Nuevo** (Ctrl/Cmd+N).
+1. Al abrir la aplicación sin documentos verás «Ningún documento abierto». Pulsa **Nuevo** (Ctrl/⌘+N).
 2. Escribe. El documento se llama «Sin título» y aparece con la marca «Sin guardar».
-3. Guárdalo con **Ctrl/Cmd+S**: se abre el diálogo para elegir carpeta y nombre (propone «Sin título.md»).
+3. Guárdalo con **Ctrl/⌘+S**: se abre el diálogo para elegir carpeta y nombre (propone «Sin título.md»).
 4. A partir de ese momento el documento se guarda solo mientras escribes.
 
 ## 3. La ventana
@@ -104,11 +105,11 @@ De arriba abajo:
 
 | Acción | Cómo |
 |---|---|
-| Documento nuevo | Archivo › Nuevo, o **Ctrl/Cmd+N** |
-| Abrir archivos | Archivo › Abrir…, o **Ctrl/Cmd+O**. Puedes elegir varios a la vez |
-| Guardar | **Ctrl/Cmd+S** |
-| Guardar como… | **Ctrl/Cmd+Mayús+S** |
-| Cerrar la pestaña | **Ctrl/Cmd+W**, la «×» de la pestaña o clic con la rueda del ratón |
+| Documento nuevo | Archivo › Nuevo, o **Ctrl/⌘+N** |
+| Abrir archivos | Archivo › Abrir…, o **Ctrl/⌘+O**. Puedes elegir varios a la vez |
+| Guardar | **Ctrl/⌘+S** |
+| Guardar como… | **Ctrl/⌘+Mayús+S** |
+| Cerrar la pestaña | **Ctrl/⌘+W**, la «×» de la pestaña o clic con la rueda del ratón |
 | Pestaña siguiente / anterior | **Ctrl+AvPág (Mac: Ctrl+Fn+↓)** / **Ctrl+RePág (Mac: Ctrl+Fn+↑)** |
 
 Se pueden abrir archivos con extensión `.md`, `.markdown`, `.mdown` y `.txt`.
@@ -134,7 +135,7 @@ Escriptor abre **una sola ventana**: si abres un archivo desde el gestor de arch
 ### Autoguardado
 
 - Un documento que ya está guardado en un archivo se **autoguarda 2 segundos después de que dejes de escribir** (y, como máximo, cada 10 segundos si escribes sin parar). También se guarda al cambiar de pestaña y al salir de la ventana.
-- Un documento nuevo, sin archivo, **no se autoguarda**: hasta que lo guardes con Ctrl/Cmd+S se conserva solo como borrador.
+- Un documento nuevo, sin archivo, **no se autoguarda**: hasta que lo guardes con Ctrl/⌘+S se conserva solo como borrador.
 - Las escrituras son **atómicas**: se escribe un archivo temporal y se sustituye al final, para que un corte de luz no deje un archivo a medias.
 
 ### Borradores y recuperación
@@ -164,7 +165,7 @@ Si borras, mueves o cambias de nombre un archivo abierto desde **fuera de Escrip
 
 El autoguardado se detiene: Escriptor **no vuelve a crear el archivo por su cuenta**. Tu texto sigue en la pestaña y en un borrador. Tú decides:
 
-- **Volver a crearlo** (o Ctrl/Cmd+S): lo guarda otra vez donde estaba. Útil si se borró por error.
+- **Volver a crearlo** (o Ctrl/⌘+S): lo guarda otra vez donde estaba. Útil si se borró por error.
 - **Guardar como…**: lo guarda donde elijas.
 - **Si lo has movido y no has escrito nada después**: cierra la pestaña, elige «No guardar» y abre el archivo desde su carpeta nueva.
 - **Si lo has movido y has escrito algo después**: usa «Guardar como…», elige el archivo en su carpeta nueva y acepta reemplazarlo.
@@ -173,7 +174,7 @@ Si el archivo vuelve a su sitio, el aviso desaparece solo. Escriptor no sabe ad�
 
 ### Archivos de solo lectura
 
-Escriptor **nunca modifica un archivo de solo lectura**. Puedes abrirlo y leerlo como cualquier otro; si escribes en él, aparece un aviso y tus cambios se conservan en un borrador. Con **Guardar como…** (o Ctrl/Cmd+S) los guardas en otro archivo. Si le das permiso de escritura, al volver a Escriptor se guarda con normalidad.
+Escriptor **nunca modifica un archivo de solo lectura**. Puedes abrirlo y leerlo como cualquier otro; si escribes en él, aparece un aviso y tus cambios se conservan en un borrador. Con **Guardar como…** (o Ctrl/⌘+S) los guardas en otro archivo. Si le das permiso de escritura, al volver a Escriptor se guarda con normalidad.
 
 ### Si no se puede guardar
 
@@ -208,17 +209,17 @@ Escriptor resalta la sintaxis mientras escribes, sin ocultarla. Los símbolos (`
 
 Escriptor **inserta** el marcado en el texto (nunca lo esconde), de dos maneras:
 
-- **Atajos**: **Ctrl/Cmd+B** negrita, **Ctrl/Cmd+I** cursiva, **Ctrl/Cmd+K** enlace. Sin texto seleccionado ponen el par de marcas con el cursor en medio. Con el enlace, el destino queda seleccionado para que lo escribas.
+- **Atajos**: **Ctrl/⌘+B** negrita, **Ctrl/⌘+I** cursiva, **Ctrl/⌘+K** enlace. Sin texto seleccionado ponen el par de marcas con el cursor en medio. Con el enlace, el destino queda seleccionado para que lo escribas.
 - **Barra de formato**: aparece sobre el texto seleccionado.
   - Con el **teclado**: selecciona con **Mayús+flechas**; la barra aparece tras una pequeña pausa.
-  - Con el **ratón**: selecciona manteniendo pulsada **Ctrl/Cmd**. Una selección normal con el ratón no la muestra; así no molesta al copiar o borrar. (Mayús+clic sirve para ampliar la selección.)
+  - Con el **ratón**: selecciona manteniendo pulsada **Ctrl/⌘**. Una selección normal con el ratón no la muestra; así no molesta al copiar o borrar. (Mayús+clic sirve para ampliar la selección.)
   - Botones: **H1 H2 H3**, **negrita**, *cursiva*, enlace, cita, lista y lista numerada. El botón «…» añade títulos 4 a 6, tachado, código y lista de tareas.
   - Cada botón **alterna**: si el formato ya está aplicado, lo quita. Con una selección de varias líneas, las listas, citas y títulos se aplican a todas (se saltan las líneas en blanco).
   - La barra se queda mientras encadenas formatos; se va al escribir, al hacer clic fuera, con **Escape** o al desplazar el texto. No aparece en el Modo Revisión. En el tema oscuro es oscura.
 
 - La tecla **Tab** sangra; **Mayús+Tab** quita la sangría.
 - Las líneas largas se ajustan visualmente al ancho de la ventana; no se insertan saltos de línea.
-- **Deshacer**: Ctrl/Cmd+Z · **Rehacer**: Ctrl+Y o Ctrl+Mayús+Z (Mac: Cmd+Mayús+Z). Cada documento tiene su propio historial, que se conserva al cambiar de pestaña.
+- **Deshacer**: Ctrl/⌘+Z · **Rehacer**: Ctrl+Y o Ctrl+Mayús+Z (Mac: ⌘+Mayús+Z). Cada documento tiene su propio historial, que se conserva al cambiar de pestaña.
 
 ## 7. La barra lateral
 
@@ -231,7 +232,7 @@ Tiene cuatro zonas:
 
 Cada zona se pliega y despliega pulsando su título.
 
-- **Mostrar u ocultar la barra lateral**: **Ctrl/Cmd+\\** o **Ctrl/Cmd+Mayús+B** (o el icono de la barra lateral, abajo a la izquierda de la barra de estado). Ctrl/Cmd+Mayús+B funciona igual en cualquier distribución de teclado.
+- **Mostrar u ocultar la barra lateral**: **Ctrl/⌘+\\** o **Ctrl/⌘+Mayús+B** (o el icono de la barra lateral, abajo a la izquierda de la barra de estado). Ctrl/⌘+Mayús+B funciona igual en cualquier distribución de teclado.
 - **Lengüeta**: cuando la barra lateral está oculta queda en el borde izquierdo una pequeña lengüeta con puntos, centrada en vertical. Un clic abre la barra y la lengüeta desaparece.
 - **Ventanas estrechas**: si la ventana se hace tan pequeña que al texto le quedarían menos de unos 560 px (con el ancho por defecto, unos 820 px de ventana), la barra lateral **se oculta sola** para dejar sitio a la escritura y **vuelve sola** al ensanchar la ventana. Si la cerraste tú a mano, se queda cerrada: ábrela con la lengüeta, el icono de la barra de estado o el atajo.
 - En una ventana estrecha la barra se abre **encima del texto**, con sombra, sin moverlo. Se cierra al abrir otro documento, al hacer clic en el texto o con **Escape** (no se cierra mientras usas el buscador, un campo de renombrar o un menú). Si ensanchas la ventana con ella abierta, queda como barra normal.
@@ -355,7 +356,7 @@ Reglas del total:
 
 ## 11. Buscar en tus documentos
 
-Pulsa **Ctrl/Cmd+Mayús+F** (o Edición › Buscar en los documentos) para llevar el cursor al campo de búsqueda de la barra lateral. Si la barra estaba oculta, se muestra.
+Pulsa **Ctrl/⌘+Mayús+F** (o Edición › Buscar en los documentos) para llevar el cursor al campo de búsqueda de la barra lateral. Si la barra estaba oculta, se muestra.
 
 - Mientras hay texto en el campo, los **resultados sustituyen** a las secciones de la barra lateral; al borrarlo o pulsar **Escape** vuelven.
 - Dos grupos: **Por nombre** y **En el contenido**, cada uno con su número de resultados. Cada resultado muestra el nombre del archivo, la colección a la que pertenece y, si coincide el contenido, un fragmento con la coincidencia resaltada.
@@ -369,12 +370,12 @@ Pulsa **Ctrl/Cmd+Mayús+F** (o Edición › Buscar en los documentos) para lleva
 
 ### Buscar y reemplazar dentro del documento
 
-Con **Ctrl/Cmd+F** (Edición › Buscar en el documento…) aparece un panel flotante arriba a la derecha del texto; con **Ctrl+H (Mac: Opción+Cmd+F)** (Edición › Reemplazar en el documento…) aparece con el campo de reemplazar. Si tenías texto seleccionado, ya viene escrito en el campo.
+Con **Ctrl/⌘+F** (Edición › Buscar en el documento…) aparece un panel flotante arriba a la derecha del texto; con **Ctrl+H (Mac: Opción+⌘+F)** (Edición › Reemplazar en el documento…) aparece con el campo de reemplazar. Si tenías texto seleccionado, ya viene escrito en el campo.
 
 - Todas las coincidencias se resaltan y el contador muestra «2 de 3». **Intro** va a la siguiente y **Mayús+Intro** a la anterior; **Esc** cierra el panel y deja el cursor en el texto.
 - Tres interruptores: **Aa** distingue mayúsculas y minúsculas (desactivado por defecto), **ab** palabra completa y **.\*** expresión regular. Los acentos siempre cuentan: «solo» no encuentra «sólo».
-- **Reemplazar** cambia la coincidencia seleccionada y pasa a la siguiente; **Todo** las cambia todas de una vez, y un solo **Ctrl/Cmd+Z** lo deshace. Al terminar, el panel indica cuántas se reemplazaron («Se reemplazaron 3 coincidencias»). Con una expresión regular puedes usar `$1`, `$2`… en el texto de reemplazo.
-- Solo actúa en el documento abierto. Para buscar en todos tus documentos usa el buscador de la barra lateral (**Ctrl/Cmd+Mayús+F**); no hay reemplazo masivo entre archivos.
+- **Reemplazar** cambia la coincidencia seleccionada y pasa a la siguiente; **Todo** las cambia todas de una vez, y un solo **Ctrl/⌘+Z** lo deshace. Al terminar, el panel indica cuántas se reemplazaron («Se reemplazaron 3 coincidencias»). Con una expresión regular puedes usar `$1`, `$2`… en el texto de reemplazo.
+- Solo actúa en el documento abierto. Para buscar en todos tus documentos usa el buscador de la barra lateral (**Ctrl/⌘+Mayús+F**); no hay reemplazo masivo entre archivos.
 
 ## 12. Renombrar archivos
 
@@ -408,7 +409,7 @@ Al renombrar:
 
 Pensado para **corregir** un texto, no para escribir. Atenúa todo salvo **la oración** donde está el cursor, y el cursor se vuelve **rojo** para recordarte que estás revisando. El texto no cambia.
 
-**Activarlo**: el icono del **ojo** en la barra de estado, **Ctrl/Cmd+Mayús+E** o Ver › Modo Revisión. No se recuerda al reabrir la aplicación.
+**Activarlo**: el icono del **ojo** en la barra de estado, **Ctrl/⌘+Mayús+E** o Ver › Modo Revisión. No se recuerda al reabrir la aplicación.
 
 - Todo el texto va atenuado salvo la oración que toca el cursor; si el cursor no está en ninguna, todo queda atenuado. El texto **seleccionado** no se atenúa.
 - El corrector ortográfico sigue activo.
@@ -426,9 +427,9 @@ Pensado para **corregir** un texto, no para escribir. Atenúa todo salvo **la or
 
 Para **leer** un documento (el manual, un capítulo ya terminado, tus notas) con el Markdown ya renderizado: títulos, negritas, listas, tablas, citas y enlaces tal como quedarán, sin los signos `#`, `**`, etc.
 
-**Activarlo y desactivarlo**: el **interruptor con el libro** de la barra de estado (justo después del ojo), **Ctrl/Cmd+Mayús+L** o Ver › Modo lectura. Es la misma ventana: el texto se transforma con un fundido suave y, al volver a pulsarlo, regresas al editor. **Escape** también sale.
+**Activarlo y desactivarlo**: el **interruptor con el libro** de la barra de estado (justo después del ojo), **Ctrl/⌘+Mayús+L** o Ver › Modo lectura. Es la misma ventana: el texto se transforma con un fundido suave y, al volver a pulsarlo, regresas al editor. **Escape** también sale.
 
-- Funciona en pantalla completa con el atajo (si la barra de estado no se ve, no hay interruptor, pero **Ctrl/Cmd+Mayús+L** sigue valiendo).
+- Funciona en pantalla completa con el atajo (si la barra de estado no se ve, no hay interruptor, pero **Ctrl/⌘+Mayús+L** sigue valiendo).
 - **Cada documento guarda su estado** mientras está abierto. Al cerrar la aplicación o el documento no se recuerda: siempre arrancan en modo edición.
 - Al entrar, la lectura te lleva a donde estaba tu cursor; al salir, el editor vuelve a donde ibas leyendo (sin mover el cursor).
 - El **ojo** (Modo Revisión) queda atenuado y sin efecto mientras lees; al volver a editar, todo sigue como estaba.
@@ -451,13 +452,13 @@ Como subrayar en papel: selecciona una frase, haz clic derecho y elige **Marcar 
 - Para **quitar** una marca o cambiarla de color, haz clic derecho sobre el texto marcado: aparece **Quitar marca**, y **Marcar ›** sirve para elegir otro color. También puedes seleccionar un tramo y marcarlo o quitarle la marca.
 - Las marcas son **solo visuales**: no se escriben en tu archivo, no lo dan por modificado y no salen al imprimir, exportar ni en el modo lectura. Cualquier programa abre tu `.md` exactamente igual que siempre.
 - Se guardan dentro de Escriptor, **en este ordenador**, ligadas al documento. Siguen ahí al cerrar y volver a abrir (también en un documento nuevo sin guardar, y si lo guardas o lo renombras desde Escriptor). Con **Guardar como…**, la copia lleva las mismas marcas y el original conserva las suyas. **No viajan con el archivo**: si copias el `.md` a otro ordenador, allí no estarán.
-- Se mueven con el texto mientras escribes. Si escribes dentro de una marca, se ensancha; si escribes justo en su principio o su final, no. Si borras todo el texto marcado, la marca desaparece con él. Con Ctrl/Cmd+Z puedes deshacer una marca o recuperarla.
+- Se mueven con el texto mientras escribes. Si escribes dentro de una marca, se ensancha; si escribes justo en su principio o su final, no. Si borras todo el texto marcado, la marca desaparece con él. Con Ctrl/⌘+Z puedes deshacer una marca o recuperarla.
 - Si editas el archivo con **otro programa**, al abrirlo una marca solo se muestra si su frase sigue exactamente igual; si ha cambiado, esa marca se descarta.
 - Quitar una marca la borra del todo: no queda ningún historial. Si la necesitas otra vez, vuelve a ponerla.
 
 ### Exportar e imprimir
 
-Desde **Archivo › Exportar › Como PDF…**, **Como HTML…** o **Como Word (.docx)…** (y **Archivo › Imprimir…**, Ctrl/Cmd+P) puedes sacar tu texto de Escriptor para enviarlo, imprimirlo o publicarlo. Funciona igual desde el editor que desde el modo lectura, con documentos guardados o nuevos, y no modifica tu archivo.
+Desde **Archivo › Exportar › Como PDF…**, **Como HTML…** o **Como Word (.docx)…** (y **Archivo › Imprimir…**, Ctrl/⌘+P) puedes sacar tu texto de Escriptor para enviarlo, imprimirlo o publicarlo. Funciona igual desde el editor que desde el modo lectura, con documentos guardados o nuevos, y no modifica tu archivo.
 
 - El resultado se genera a partir del texto, no de lo que ves en pantalla: siempre sale **claro, sobre fondo blanco**, con tipografía de lectura, márgenes cómodos y tamaño A4 en el PDF. El HTML es un único archivo que se abre en cualquier navegador.
 - El nombre propuesto es el del documento (`Informe.pdf`) y la carpeta, la del documento (o Documentos, si aún no lo has guardado). No hace falta que escribas la extensión: se añade sola. Si ya existe un archivo con ese nombre, se te pregunta antes de reemplazarlo.
@@ -470,17 +471,17 @@ Desde **Archivo › Exportar › Como PDF…**, **Como HTML…** o **Como Word (
 ## 16. Aspecto: temas, zoom y pantalla completa
 
 - **Tema**: claro, oscuro o el del **sistema** (por defecto). Se elige con los tres iconos del pie de la barra lateral, junto a la rueda dentada (o Ver › Cambiar tema, que funciona también con la barra oculta). Se recuerda.
-- **Zoom**: Ver › Acercar / Alejar / Tamaño real (Ctrl/Cmd++, Ctrl/Cmd+−, Ctrl/Cmd+0). Acercar funciona con la tecla «+» tal como la produce tu teclado: en un teclado español basta Ctrl/Cmd++ (sin Mayús); en uno americano, Ctrl/Cmd+= o Ctrl/Cmd+Mayús+=. También sirve el «+» del teclado numérico.
-- **Pantalla completa**: **F11** o Ver › Pantalla completa (Mac: **Ctrl+Cmd+F** o Ver › Pantalla completa).
+- **Zoom**: Ver › Acercar / Alejar / Tamaño real (Ctrl/⌘++, Ctrl/⌘+−, Ctrl/⌘+0). Acercar funciona con la tecla «+» tal como la produce tu teclado: en un teclado español basta Ctrl/⌘++ (sin Mayús); en uno americano, Ctrl/⌘+= o Ctrl/⌘+Mayús+=. También sirve el «+» del teclado numérico.
+- **Pantalla completa**: **F11** o Ver › Pantalla completa (Mac: **Ctrl+⌘+F** o Ver › Pantalla completa).
 - **Idioma de la interfaz**: español, inglés, catalán o francés. Por defecto sigue el del sistema operativo; se cambia en **Ver › Idioma de la interfaz** y se aplica la próxima vez que abras Escriptor (no se recarga al momento para no arriesgar lo que estés escribiendo).
 
 ### Ajustes
 
-Abre los ajustes con la **rueda dentada** al pie de la barra lateral (solo visible con la barra abierta), con **Ver › Ajustes…** o con **Ctrl/Cmd+,**. Se cierran con **Esc** o con la ✕. Los cambios se aplican al instante y no hay botón de guardar.
+Abre los ajustes con la **rueda dentada** al pie de la barra lateral (solo visible con la barra abierta), con **Ver › Ajustes…** o con **Ctrl/⌘+,**. Se cierran con **Esc** o con la ✕. Los cambios se aplican al instante y no hay botón de guardar.
 
-- **Autoguardado**: activado por defecto. Si lo desactivas, los documentos solo se guardan cuando tú lo ordenas (Ctrl/Cmd+S); al cerrar una pestaña con cambios, Escriptor te pregunta. Los borradores siguen protegiendo tu texto ante un cierre inesperado. Al volver a activarlo se guardan los cambios pendientes.
+- **Autoguardado**: activado por defecto. Si lo desactivas, los documentos solo se guardan cuando tú lo ordenas (Ctrl/⌘+S); al cerrar una pestaña con cambios, Escriptor te pregunta. Los borradores siguen protegiendo tu texto ante un cierre inesperado. Al volver a activarlo se guardan los cambios pendientes.
 - **Restaurar pestañas al abrir**: activado por defecto. Desactivado, Escriptor arranca sin pestañas (la recuperación tras un cierre inesperado funciona siempre).
-- **Ocultado automático de barras laterales**: desactivado por defecto. Al activarlo, la barra lateral y este panel de ajustes se esconden solos para que nunca te quiten sitio al escribir. La barra lateral flota **encima** del texto cuando la abres (sin moverlo). Todo lo abierto se esconde: al **teclear** o **hacer clic** en el texto (aunque lo hayas abierto a propósito), o a los 3, 5 o 10 segundos (a tu elección) con el puntero fuera de las barras. Mientras el puntero esté sobre una barra, se queda abierta; tampoco se esconde mientras usas el buscador, un campo de nombre o un menú. La barra lateral se abre acercando el puntero al **borde izquierdo**, con la lengüeta, el icono o Ctrl/Cmd+Mayús+B (el panel, con la rueda dentada o Ctrl/Cmd+,). Si cierras la barra a mano, el borde no la reabre hasta que la abras otra vez.
+- **Ocultado automático de barras laterales**: desactivado por defecto. Al activarlo, la barra lateral y este panel de ajustes se esconden solos para que nunca te quiten sitio al escribir. La barra lateral flota **encima** del texto cuando la abres (sin moverlo). Todo lo abierto se esconde: al **teclear** o **hacer clic** en el texto (aunque lo hayas abierto a propósito), o a los 3, 5 o 10 segundos (a tu elección) con el puntero fuera de las barras. Mientras el puntero esté sobre una barra, se queda abierta; tampoco se esconde mientras usas el buscador, un campo de nombre o un menú. La barra lateral se abre acercando el puntero al **borde izquierdo**, con la lengüeta, el icono o Ctrl/⌘+Mayús+B (el panel, con la rueda dentada o Ctrl/⌘+,). Si cierras la barra a mano, el borde no la reabre hasta que la abras otra vez.
 - **Ocultar las pestañas al escribir**: activado por defecto. Con la barra lateral cerrada, las pestañas se desvanecen mientras escribes ([más detalles](#las-pestañas)). Desactivado, están siempre a la vista.
 - **Interlineado**: cuatro opciones, la normal y tres con +0,25, +0,5 y +0,75 de separación.
 - **Tipo de letra**: «Roboto Mono» (por defecto) o «Source Sans 3». Las dos van incluidas en la aplicación, así que todos ven exactamente lo mismo en cualquier equipo. Cambia solo la letra del editor y del modo lectura; las exportaciones no cambian.
@@ -491,13 +492,13 @@ Abre los ajustes con la **rueda dentada** al pie de la barra lateral (solo visib
 - **Ancho del texto** (columna del editor): **Reducido** (620 px), **Normal** (780 px, por defecto), **Extendido** (960 px) o **Completo** (el 90 % del espacio junto a la barra lateral, centrado). La barra lateral se oculta sola en ventanas estrechas según el ancho elegido.
 - **Restablecer valores por defecto**: deja todos los ajustes como vienen de fábrica.
 
-**Zoom y tamaño del texto no son lo mismo**: el zoom (Ctrl/Cmd++, Ctrl/Cmd+−) amplía toda la aplicación, como acercarse a la pantalla; el tamaño del texto cambia solo la letra del editor.
+**Zoom y tamaño del texto no son lo mismo**: el zoom (Ctrl/⌘++, Ctrl/⌘+−) amplía toda la aplicación, como acercarse a la pantalla; el tamaño del texto cambia solo la letra del editor.
 
 ### Bajar el telón
 
 Para cuando te levantas un momento (a por un café, al mostrador de una cafetería) y no quieres que nadie eche un vistazo a tu texto. **Bajar el telón** cubre toda la ventana, con la barra lateral, las pestañas y la barra de estado, y deja solo el logo de Escriptor.
 
-- **Bajar**: Ver › Bajar el telón, **Ctrl/Cmd+Mayús+T** o el icono del telón en la barra de estado. La primera vez te pide elegir **cuatro números**, que escribes dos veces para evitar errores.
+- **Bajar**: Ver › Bajar el telón, **Ctrl/⌘+Mayús+T** o el icono del telón en la barra de estado. La primera vez te pide elegir **cuatro números**, que escribes dos veces para evitar errores.
 - **Subir**: haz clic en el logo y escribe los cuatro números. Si te equivocas, los círculos tiemblan y se vacían; tras tres fallos seguidos hay una pausa de unos segundos. **Esc** vuelve a la pantalla anterior.
 - **Cambiar los números**: Ajustes › Telón › Cambiar… (no hace falta recordar los anteriores, así que sirve también si los has olvidado).
 - **Tu texto está a salvo**: bajar el telón no cierra nada ni detiene el guardado. Los documentos guardados siguen autoguardándose y los borradores, protegiéndose. Al subirlo, todo está como lo dejaste, con el cursor en su sitio. Mientras está bajado, el título de la ventana tampoco muestra el nombre del documento.
@@ -508,28 +509,28 @@ Para cuando te levantas un momento (a por un café, al mostrador de una cafeter�
 
 | Atajo | Acción |
 |---|---|
-| Ctrl/Cmd+N | Documento nuevo |
-| Ctrl/Cmd+O | Abrir archivos |
-| Ctrl/Cmd+S | Guardar |
-| Ctrl/Cmd+Mayús+S | Guardar como… |
+| Ctrl/⌘+N | Documento nuevo |
+| Ctrl/⌘+O | Abrir archivos |
+| Ctrl/⌘+S | Guardar |
+| Ctrl/⌘+Mayús+S | Guardar como… |
 | F2 | Renombrar el archivo |
-| Ctrl/Cmd+W | Cerrar la pestaña |
+| Ctrl/⌘+W | Cerrar la pestaña |
 | Ctrl+AvPág / Ctrl+RePág (Mac: Ctrl+Fn+↓ / Ctrl+Fn+↑) | Pestaña siguiente / anterior |
-| Ctrl/Cmd+Mayús+F | Buscar en los documentos |
-| Ctrl/Cmd+F | Buscar en el documento |
-| Ctrl+H (Mac: Opción+Cmd+F) | Buscar y reemplazar en el documento |
-| Ctrl/Cmd+\\ o Ctrl/Cmd+Mayús+B | Mostrar u ocultar la barra lateral |
-| Ctrl/Cmd+, | Abrir los ajustes |
-| Ctrl/Cmd+B / Ctrl/Cmd+I / Ctrl/Cmd+K | Negrita / cursiva / enlace |
-| Ctrl/Cmd+Mayús+E | Modo Revisión |
-| Ctrl/Cmd+Mayús+L | Modo lectura |
-| Ctrl/Cmd+Mayús+T | Bajar el telón |
-| Ctrl/Cmd+P | Imprimir |
+| Ctrl/⌘+Mayús+F | Buscar en los documentos |
+| Ctrl/⌘+F | Buscar en el documento |
+| Ctrl+H (Mac: Opción+⌘+F) | Buscar y reemplazar en el documento |
+| Ctrl/⌘+\\ o Ctrl/⌘+Mayús+B | Mostrar u ocultar la barra lateral |
+| Ctrl/⌘+, | Abrir los ajustes |
+| Ctrl/⌘+B / Ctrl/⌘+I / Ctrl/⌘+K | Negrita / cursiva / enlace |
+| Ctrl/⌘+Mayús+E | Modo Revisión |
+| Ctrl/⌘+Mayús+L | Modo lectura |
+| Ctrl/⌘+Mayús+T | Bajar el telón |
+| Ctrl/⌘+P | Imprimir |
 | F1 | Abrir el manual de usuario |
-| F11 (Mac: Ctrl+Cmd+F) | Pantalla completa |
-| Ctrl/Cmd++ / Ctrl/Cmd+− / Ctrl/Cmd+0 | Acercar / alejar / tamaño real |
-| Ctrl/Cmd+Z | Deshacer |
-| Ctrl+Y o Ctrl+Mayús+Z (Mac: Cmd+Mayús+Z) | Rehacer |
+| F11 (Mac: Ctrl+⌘+F) | Pantalla completa |
+| Ctrl/⌘++ / Ctrl/⌘+− / Ctrl/⌘+0 | Acercar / alejar / tamaño real |
+| Ctrl/⌘+Z | Deshacer |
+| Ctrl+Y o Ctrl+Mayús+Z (Mac: ⌘+Mayús+Z) | Rehacer |
 | Tab / Mayús+Tab | Sangrar / quitar sangría |
 | Escape | Cancelar un cuadro de texto, borrar la búsqueda, cerrar un menú |
 
