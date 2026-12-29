@@ -564,3 +564,7 @@ Els teus textos **mai** es desen allà: són on tu els desis.
 **Un fitxer no suma al total d'una etiqueta.** Ha de portar `#etiqueta@words`, pertànyer a la mateixa col·lecció i estar desat (els documents sense desar compten només per ells mateixos).
 
 **El cercador no troba una cosa que sé que hi és.** Recorda: mínim 2 lletres, `ñ` i `ç` són lletres diferents, i diverses paraules es cerquen com a frase seguida. Cerca a les col·leccions i als documents oberts, no a carpetes que no siguin a cap col·lecció.
+
+## Versió beta
+
+La versió beta és gratuïta i completa, sense clau. Cada versió funciona **sis mesos** des que es publica; les dues darreres setmanes ho indica a la barra d’estat. Quan caduca pots obrir i llegir els documents, però no escriure-hi: baixa la versió més recent. Per comunicar un error o una idea fes servir **Ajuda › Envia comentaris…**, que prepara un correu al teu programa de correu.

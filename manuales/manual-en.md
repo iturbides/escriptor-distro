@@ -564,3 +564,7 @@ Your texts are **never** saved there: they are wherever you save them.
 **A file does not add up in a tag's total.** It must carry `#tag@words`, belong to the same collection and be saved (unsaved documents count only for themselves).
 
 **The search does not find something I know is there.** Remember: minimum 2 letters, `ñ` and `ç` are different letters, and several words are searched as a phrase in sequence. It searches the collections and the open documents, not folders that are in no collection.
+
+## Beta version
+
+The beta version is free and complete, with no key. Each version works for **six months** from its release; during the last two weeks the status bar says so. Once it expires you can open and read your documents, but not write: download the latest version. To report a problem or an idea use **Help › Send feedback…**, which prepares a message in your email program.

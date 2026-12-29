@@ -564,3 +564,7 @@ Vos textes n'y sont **jamais** enregistrés : ils se trouvent là où vous les e
 **Un fichier ne s'additionne pas au total d'une étiquette.** Il doit porter `#étiquette@words`, appartenir à la même collection et être enregistré (les documents non enregistrés ne comptent que pour eux-mêmes).
 
 **La recherche ne trouve pas quelque chose que je sais être là.** Rappelez-vous : minimum 2 lettres, `ñ` et `ç` sont des lettres distinctes, et plusieurs mots sont recherchés comme une phrase à la suite. Elle cherche dans les collections et dans les documents ouverts, pas dans les dossiers qui ne sont dans aucune collection.
+
+## Version bêta
+
+La version bêta est gratuite et complète, sans clé. Chaque version fonctionne **six mois** à partir de sa publication ; les deux dernières semaines, la barre d’état l’indique. Une fois expirée, vous pouvez ouvrir et lire vos documents, mais pas écrire : téléchargez la version la plus récente. Pour signaler un problème ou une idée, utilisez **Aide › Envoyer des commentaires…**, qui prépare un message dans votre logiciel de courrier.

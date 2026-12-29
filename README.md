@@ -8,7 +8,7 @@ Website: [escriptor.com](https://escriptor.com) · Contact: author@escriptor.com
 
 ## Status
 
-The **0.9.0 beta** is in preparation. It will be free, need no key, and work until **15 April 2027**. After that you will still be able to open, read and copy your texts.
+The **0.9.0 beta** is in preparation. It will be free and need no key. Each beta version works for **six months** from its release; after that you can still open, read and copy your texts, and download a newer one.
 
 ## Download and install (Linux, 64-bit)
 
@@ -67,7 +67,7 @@ Escriptor is proprietary software. This repository only distributes releases; it
 
 Escriptor es un editor de texto en Markdown, minimalista, para escribir sin distracciones. Tus textos son archivos `.md` normales en tu ordenador: sin nube y sin cuentas.
 
-**Estado:** la **beta 0.9.0** está en preparación. Será gratuita, sin clave, y funcionará hasta el **15 de abril de 2027**. Después podrás seguir abriendo, leyendo y copiando tus textos.
+**Estado:** la **beta 0.9.0** está en preparación. Será gratuita y sin clave. Cada versión beta funciona **seis meses** desde que se publica; después podrás seguir abriendo, leyendo y copiando tus textos, y descargar una más reciente.
 
 **Descarga para Linux (64 bits):** los instaladores se publicarán en [Releases](../../releases). Usa la AppImage en cualquier distribución, el `.rpm` en Fedora o el `.deb` en Debian y Ubuntu, con las órdenes de arriba.
 
@@ -91,7 +91,7 @@ Escriptor es software propietario. Este repositorio solo distribuye las versione
 
 Escriptor és un editor de text en Markdown, minimalista, per escriure sense distraccions. Els teus textos són fitxers `.md` normals al teu ordinador: sense núvol i sense comptes.
 
-**Estat:** la **beta 0.9.0** està en preparació. Serà gratuïta, sense clau, i funcionarà fins al **15 d'abril de 2027**. Després podràs continuar obrint, llegint i copiant els teus textos.
+**Estat:** la **beta 0.9.0** està en preparació. Serà gratuïta i sense clau. Cada versió beta funciona **sis mesos** des que es publica; després podràs continuar obrint, llegint i copiant els teus textos, i baixar-ne una de més recent.
 
 **Descàrrega per a Linux (64 bits):** els instal·ladors es publicaran a [Releases](../../releases). Fes servir l'AppImage a qualsevol distribució, el `.rpm` a Fedora o el `.deb` a Debian i Ubuntu, amb les ordres de més amunt.
 

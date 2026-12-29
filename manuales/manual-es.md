@@ -564,3 +564,7 @@ Tus textos **nunca** se guardan ahí: están donde tú los guardes.
 **Un archivo no suma en el total de una etiqueta.** Debe llevar `#etiqueta@words`, pertenecer a la misma colección y estar guardado (los documentos sin guardar cuentan solo consigo mismos).
 
 **El buscador no encuentra algo que sé que está.** Recuerda: mínimo 2 letras, `ñ` y `ç` son letras distintas, y varias palabras se buscan como frase seguida. Busca en las colecciones y en los documentos abiertos, no en carpetas que no estén en ninguna colección.
+
+## Versión beta
+
+La versión beta es gratuita y completa, sin clave. Cada versión funciona **seis meses** desde que se publica; las dos últimas semanas lo indica en la barra de estado. Al caducar puedes abrir y leer tus documentos, pero no escribir: descarga la versión más reciente. Para contar un fallo o una idea usa **Ayuda › Enviar comentarios…**, que prepara un correo en tu programa de correo.
